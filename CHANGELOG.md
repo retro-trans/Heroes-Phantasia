@@ -9,6 +9,8 @@
 
 - Public release 0.1.62 explicitly authorized on 2026-11-05. Packages the exact reviewed ISO with full original-disc and published-0.1.61 upgrade patches using pinned Retro Trans Tools. Notes distinguish the diagnostic replay, fresh boot and remaining gameplay coverage.
 
+- Publishes `v0.1.62` as Latest. Both patches reproduce the reviewed ISO, all five uploaded hashes and sizes match, and the tag identifies the sanitized source commit. Catalog refresh `41948902023` succeeds; public original/.61 direct routes, .50/.45 intermediate routes, current-version no-op and unknown-hash rejection pass.
+
 ## 0.1.61 — 2026-10-13 (Gift spacing and field notices)
 
 - Adds the missing space before the highlighted Gift in Ryudock's teleportation dialogue in both protagonist branches. Keeps the words, color/dictionary controls, pages and authored scene/tail tracks.

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "repo": "retro-trans/Heroes-Phantasia",
+  "tag": "v0.1.62",
+  "catalog": "public",
+  "catalog_sha256": "33e8b7d26eaa178c764b5fa73055653c6fec154b81ebb8877baad504b5975094",
+  "routes": [
+    {
+      "source_version": "original",
+      "patch": "Heroes-Phantasia-English-0.1.62.xdelta",
+      "one_step": true,
+      "patch_integrity_matches": true
+    },
+    {
+      "source_version": "0.1.61",
+      "patch": "Heroes-Phantasia-English-0.1.61-to-0.1.62.xdelta",
+      "one_step": true,
+      "patch_integrity_matches": true
+    },
+    {
+      "source_version": "0.1.50",
+      "steps": 2,
+      "patches": [
+        "Heroes-Phantasia-English-0.1.50-to-0.1.61.xdelta",
+        "Heroes-Phantasia-English-0.1.61-to-0.1.62.xdelta"
+      ]
+    },
+    {
+      "source_version": "0.1.45",
+      "steps": 3,
+      "patches": [
+        "Heroes-Phantasia-English-0.1.45-to-0.1.50.xdelta",
+        "Heroes-Phantasia-English-0.1.50-to-0.1.61.xdelta",
+        "Heroes-Phantasia-English-0.1.61-to-0.1.62.xdelta"
+      ]
+    }
+  ],
+  "current_version_no_op": true,
+  "unknown_hash_rejected": true,
+  "source_commit": "5f8ddc87e2457a07057ee828b21aaac264823472"
+}

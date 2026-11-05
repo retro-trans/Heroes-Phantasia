@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "manifest_sha256": "c82e8fcdc3487f0d718f2e92ad9d6cb56633ea29e09a1da4d4b0654c878df1a3",
+  "patches": [
+    {
+      "patch": "Heroes-Phantasia-English-0.1.62.xdelta",
+      "roundtrip_verified": true,
+      "target_sha256": "b5f8fc65732f4e419d3e1413f8638139ecfccb46eeba665e97d32a9ebc034f42"
+    },
+    {
+      "patch": "Heroes-Phantasia-English-0.1.61-to-0.1.62.xdelta",
+      "roundtrip_verified": true,
+      "target_sha256": "b5f8fc65732f4e419d3e1413f8638139ecfccb46eeba665e97d32a9ebc034f42"
+    }
+  ]
+}
