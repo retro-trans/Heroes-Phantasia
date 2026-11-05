@@ -1,5 +1,7 @@
 # Retro Trans release packaging
 
+The authorized **0.1.62** release uses `tools/package_release_062.py --source-commit <full-commit>` (add `--write` after reviewing the plan). It pins Retro Trans Tools to `ad2ef487c0b2079149106994644f4f4968004d8d` under `work/source/release_062/retro-trans-tools`, declares the existing PSP project package ID from the central game library, and builds original-disc and published-0.1.61 patches. Both must reproduce SHA-256 `b5f8fc65732f4e419d3e1413f8638139ecfccb46eeba665e97d32a9ebc034f42`. `tools/verify_release_062.py` checks direct and historical upgrade routes, uploaded asset integrity and the published tag.
+
 Follow the [Retro Trans release standard](https://github.com/retro-trans/retro-trans-tools/blob/main/docs/RELEASE_STANDARD.md), using stable game ID `heroes-phantasia`, platform `PSP`, language `en`, edition `English` and repository `retro-trans/Heroes-Phantasia`.
 
 The first public version is **0.1.45**, reproducing the exact reviewed local candidate. Its full patch takes only the original Japanese ISO; earlier local builds are not public upgrade sources. Read the release notes for actual testing coverage.

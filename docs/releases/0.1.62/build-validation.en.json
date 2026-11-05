@@ -1,0 +1,218 @@
+{
+  "version": "0.1.62",
+  "iso_sha256": "b5f8fc65732f4e419d3e1413f8638139ecfccb46eeba665e97d32a9ebc034f42",
+  "executable_sha256": "d2161bca6d93861ef322abed40277596876ad614be445a35a8103acea3fb7fb7",
+  "native_event_unchanged": true,
+  "translated_prologue_byte_exact": true,
+  "title_version_verified_in_iso": true,
+  "unselected_archive_toc_rows_exact": 5185,
+  "only_two_notice_data_slots_changed": true,
+  "combat_code_and_data_unchanged": true,
+  "notice_allocation_guard": {
+    "guard_passed": true,
+    "notices": 14,
+    "event_occurrences": 17,
+    "rows": [
+      {
+        "id": "field_notice_047_00",
+        "source_controls": [
+          18,
+          14
+        ],
+        "target_controls": [
+          18,
+          14
+        ],
+        "source_rows": 1,
+        "target_rows": 1,
+        "occurrences": 2
+      },
+      {
+        "id": "field_notice_047_01",
+        "source_controls": [
+          18,
+          14
+        ],
+        "target_controls": [
+          18,
+          14
+        ],
+        "source_rows": 1,
+        "target_rows": 1,
+        "occurrences": 1
+      },
+      {
+        "id": "field_notice_047_02",
+        "source_controls": [
+          18,
+          14
+        ],
+        "target_controls": [
+          18,
+          14
+        ],
+        "source_rows": 1,
+        "target_rows": 1,
+        "occurrences": 1
+      },
+      {
+        "id": "field_notice_047_03",
+        "source_controls": [
+          18,
+          14
+        ],
+        "target_controls": [
+          18,
+          14
+        ],
+        "source_rows": 1,
+        "target_rows": 1,
+        "occurrences": 1
+      },
+      {
+        "id": "field_notice_047_04",
+        "source_controls": [
+          18,
+          14
+        ],
+        "target_controls": [
+          18,
+          14
+        ],
+        "source_rows": 1,
+        "target_rows": 1,
+        "occurrences": 1
+      },
+      {
+        "id": "field_notice_047_05",
+        "source_controls": [
+          18,
+          14
+        ],
+        "target_controls": [
+          18,
+          14
+        ],
+        "source_rows": 1,
+        "target_rows": 1,
+        "occurrences": 1
+      },
+      {
+        "id": "field_notice_047_06",
+        "source_controls": [
+          18,
+          14
+        ],
+        "target_controls": [
+          18,
+          14
+        ],
+        "source_rows": 1,
+        "target_rows": 1,
+        "occurrences": 1
+      },
+      {
+        "id": "field_notice_047_07",
+        "source_controls": [
+          18,
+          14
+        ],
+        "target_controls": [
+          18,
+          14
+        ],
+        "source_rows": 1,
+        "target_rows": 1,
+        "occurrences": 1
+      },
+      {
+        "id": "field_notice_047_08",
+        "source_controls": [
+          18,
+          14
+        ],
+        "target_controls": [
+          18,
+          14
+        ],
+        "source_rows": 1,
+        "target_rows": 1,
+        "occurrences": 1
+      },
+      {
+        "id": "field_notice_047_09",
+        "source_controls": [
+          18,
+          14
+        ],
+        "target_controls": [
+          18,
+          14
+        ],
+        "source_rows": 1,
+        "target_rows": 1,
+        "occurrences": 2
+      },
+      {
+        "id": "field_notice_047_10",
+        "source_controls": [
+          18,
+          14
+        ],
+        "target_controls": [
+          18,
+          14
+        ],
+        "source_rows": 1,
+        "target_rows": 1,
+        "occurrences": 2
+      },
+      {
+        "id": "field_notice_047_11",
+        "source_controls": [
+          18,
+          14
+        ],
+        "target_controls": [
+          18,
+          14
+        ],
+        "source_rows": 1,
+        "target_rows": 1,
+        "occurrences": 1
+      },
+      {
+        "id": "field_notice_061_discovery",
+        "source_controls": [
+          17,
+          18,
+          14
+        ],
+        "target_controls": [
+          17,
+          18,
+          14
+        ],
+        "source_rows": 2,
+        "target_rows": 2,
+        "occurrences": 1
+      },
+      {
+        "id": "field_notice_061_party_unlock",
+        "source_controls": [
+          18,
+          14
+        ],
+        "target_controls": [
+          18,
+          14
+        ],
+        "source_rows": 1,
+        "target_rows": 1,
+        "occurrences": 1
+      }
+    ],
+    "rule": "Preserve original line/page/end control sequence before late remap"
+  },
+  "dialogue_layout_guard_passed": true
+}

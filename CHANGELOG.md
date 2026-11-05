@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.62 — 2026-11-05 (Adloaz transition crash)
+
+- Fixes the Party Menu unlock notice after the portal movie. The native owner allocates one row before the late English remap; the previous two-line replacement attempted a virtual call through a nonexistent second row.
+- Uses a single-line unlock notice and repairs the same latent allocation mismatch in the Giroro, Tamama and Hei joining notice. Both replacements fit their existing byte slots and a conservative 13-pixel advance bound.
+- Adds a mandatory local-build allocation guard for all 14 mapped notices (17 event occurrences), with regression checks that reject both old payloads. Preserves native code, loaded sizes, relocations, combat and event resources.
+- Creates local test build 0.1.62 with a synchronized title stamp. Runtime validation and its scope are recorded in `docs/ADLOAZ_CRASH_062.md`.
+
+- Public release 0.1.62 explicitly authorized on 2026-11-05. Packages the exact reviewed ISO with full original-disc and published-0.1.61 upgrade patches using pinned Retro Trans Tools. Notes distinguish the diagnostic replay, fresh boot and remaining gameplay coverage.
+
 ## 0.1.61 — 2026-10-13 (Gift spacing and field notices)
 
 - Adds the missing space before the highlighted Gift in Ryudock's teleportation dialogue in both protagonist branches. Keeps the words, color/dictionary controls, pages and authored scene/tail tracks.

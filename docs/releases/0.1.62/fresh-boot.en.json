@@ -1,0 +1,9 @@
+{
+  "version": "0.1.62",
+  "fresh_boot_without_save_state": true,
+  "iso_sha256": "b5f8fc65732f4e419d3e1413f8638139ecfccb46eeba665e97d32a9ebc034f42",
+  "module_base": "0x8804000",
+  "both_notice_slots_match_built_iso": true,
+  "title_stamp_visually_verified": true,
+  "screenshot_sha256": "9e2ba8734617fdaea58493c38039100d5bc241373cc196f7ec7525bf958252c9"
+}

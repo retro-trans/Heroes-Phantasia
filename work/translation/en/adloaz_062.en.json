@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "language": "en",
+  "rows": [
+    {
+      "id": "field_notice_047_07",
+      "file": "fld/event/d01.evt",
+      "category": "field_notice_allocation_fix",
+      "target": "{1A}5Giroro, Tamama and Hei joined!{12}{0E}",
+      "status": "translated",
+      "notes": "Single-line replacement preserves the native pre-remap row allocation; supersedes the earlier two-line target."
+    },
+    {
+      "id": "field_notice_061_party_unlock",
+      "file": "fld/event/d99.evt",
+      "category": "field_notice_allocation_fix",
+      "target": "{1A}5New Party Menu features unlocked.{12}{0E}",
+      "status": "translated",
+      "notes": "Single-line replacement preserves the native pre-remap row allocation; supersedes the earlier two-line target."
+    }
+  ]
+}

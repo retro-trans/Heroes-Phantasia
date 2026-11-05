@@ -1,0 +1,17 @@
+{
+  "version": "0.1.62",
+  "scope": "Supplied .61 emulator state with two exact .62 notice data slots installed; test-only enemy HP reduced to 1; native post-battle event and movies executed normally",
+  "manager": "0x8cb3184",
+  "array": "0x8cb3270",
+  "allocated_bytes": 232,
+  "row_stride": 232,
+  "parsed_rows": 1,
+  "active_rows": 1,
+  "notice_text": "New Party Menu features unlocked.",
+  "native_row_allocation_passed": true,
+  "continued_into_forest": true,
+  "invalid_jump_breakpoint_hit": false,
+  "input_state_sha256": "557440aa628f0fcdc34b68fc110616f1ec2d360c777f3905e173ebb0a91b837d",
+  "fixed_notice_sha256": "ba9a1740c86b4684f6194686ceffd29d7bb2452bfa4bf8a2980f47438500cb21",
+  "fixed_world_sha256": "195154bc5ffe85c633c9ed65e588a8e52f5f2da909e7253f0e5d5f6139d8533e"
+}
