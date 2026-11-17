@@ -8,4 +8,4 @@ Do not commit Japanese script dumps, game binaries, extracted assets, original f
 
 Preview every data-changing script before `--write`. The current tools are analysis and development workflows, with local inputs documented in their source; a clean checkout is not a complete release rebuild. New local builds use a fresh version and `tools/build_local.py`, with a changelog entry. Publishing a GitHub release requires the project lead's explicit request.
 
-See [the translation guide](docs/TRANSLATING.md) and [tool guide](docs/TOOLS.md). The project also welcomes reports in the [Retro Trans community](https://discord.gg/MssepShjmB).
+See [the translation guide](docs/TRANSLATING.md) and [tool guide](docs/TOOLS.md). The project also welcomes reports in the [Retro Trans community](https://discord.gg/nZBZfTDfCP).

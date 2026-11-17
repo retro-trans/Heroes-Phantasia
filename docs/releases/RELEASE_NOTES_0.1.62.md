@@ -46,4 +46,4 @@ This remains a work-in-progress machine translation, produced with large languag
 * Translation and implementation assistance: OpenAI Codex
 * Patching and packaging: [Retro Trans Tools](https://github.com/retro-trans/retro-trans-tools)
 
-See the [changelog](https://github.com/retro-trans/Heroes-Phantasia/blob/main/CHANGELOG.md) and [source repository](https://github.com/retro-trans/Heroes-Phantasia). GitHub source archives contain translation sources and tools, not a complete clean-checkout ISO rebuild. Report problems in [Issues](https://github.com/retro-trans/Heroes-Phantasia/issues) or [Discord](https://discord.gg/MssepShjmB).
+See the [changelog](https://github.com/retro-trans/Heroes-Phantasia/blob/main/CHANGELOG.md) and [source repository](https://github.com/retro-trans/Heroes-Phantasia). GitHub source archives contain translation sources and tools, not a complete clean-checkout ISO rebuild. Report problems in [Issues](https://github.com/retro-trans/Heroes-Phantasia/issues) or [Discord](https://discord.gg/nZBZfTDfCP).

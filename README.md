@@ -60,7 +60,7 @@ The advanced font, archive and ISO builders depend on extracted original resourc
 | Translation and implementation assistance | OpenAI Codex |
 | Patch application and release packaging | [Retro Trans Tools](https://github.com/retro-trans/retro-trans-tools) |
 
-Translation drafts were produced with large language models and reviewed using scene context and a researched glossary. Review notes retain uncertainties. Bug reports, proofreading and playtesting are welcome in [Issues](https://github.com/retro-trans/Heroes-Phantasia/issues) and the [Retro Trans community](https://discord.gg/MssepShjmB).
+Translation drafts were produced with large language models and reviewed using scene context and a researched glossary. Review notes retain uncertainties. Bug reports, proofreading and playtesting are welcome in [Issues](https://github.com/retro-trans/Heroes-Phantasia/issues) and the [Retro Trans community](https://discord.gg/nZBZfTDfCP).
 
 ## License
 

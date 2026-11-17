@@ -73,6 +73,6 @@ English translation text, glossaries, selected layout metadata and tools are ava
 
 ### Contribute
 
-Bug reports, proofreading and playtesting are welcome in [Issues](https://github.com/retro-trans/Heroes-Phantasia/issues) and at **[discord.gg/MssepShjmB](https://discord.gg/MssepShjmB)**.
+Bug reports, proofreading and playtesting are welcome in [Issues](https://github.com/retro-trans/Heroes-Phantasia/issues) and at **[discord.gg/nZBZfTDfCP](https://discord.gg/nZBZfTDfCP)**.
 
 No complete game images are included. Apply the patches to your own disc image.
