@@ -56,7 +56,8 @@ The advanced font, archive and ISO builders depend on extracted original resourc
 
 | Role | Contributors |
 | --- | --- |
-| Project lead and testing | [binhlt0402](https://github.com/binhlt0402) |
+| Project lead | pow |
+| Tester | rikineko |
 | Translation and implementation assistance | OpenAI Codex |
 | Patch application and release packaging | [Retro Trans Tools](https://github.com/retro-trans/retro-trans-tools) |
 
