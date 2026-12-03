@@ -1,0 +1,151 @@
+{
+  "version": "0.1.42",
+  "loaded_build": "0.1.64",
+  "loaded_iso_sha256": "e21779587e2af8dae1419733567a43a141051c52b93c263749ec9c988ea51d25",
+  "candidate_sha256": "cc42a572033772f0d6a9b5045608b105ffbd19af48bfad204e2f21e386b84b13",
+  "installed_candidate": true,
+  "module_base": 142622720,
+  "cases": [
+    {
+      "case": "p102070_301.0_91.0",
+      "shape": 137,
+      "selected": true,
+      "visible_lines": 2,
+      "center": [
+        301.0,
+        91.0
+      ],
+      "text_center_x": 301.0,
+      "passed": true,
+      "sloping_text_interior_verified": true,
+      "native_side_corner_deltas_preserved": true,
+      "original_tail_ray_verified": true,
+      "tail_angle_deg": 7.8292430317541575,
+      "tail_perpendicular_reach_px": 12.0,
+      "tail_base_width_px": 8.399993896484375,
+      "tail_dark_outline_verified": true,
+      "tail_inner_base_width_px": 6.45001220703125,
+      "tail_outer_base_width_px": 10.350006103515625,
+      "repeat_draw_exact": true,
+      "native_vertex_count_verified": true,
+      "native_fan_setup_verified": true,
+      "native_text_setup_verified": true,
+      "unrendered_float_fan_area_error": 0.0,
+      "native_integer_fan_verified": true,
+      "border_strip_uses_no_hub": true,
+      "fan_origin": [
+        234.03125,
+        115.25
+      ],
+      "fan_fill_matches_contour": true,
+      "single_shared_tip": true
+    },
+    {
+      "case": "p102070_363.0_91.0",
+      "shape": 137,
+      "selected": true,
+      "visible_lines": 2,
+      "center": [
+        363.0,
+        91.0
+      ],
+      "text_center_x": 338.5,
+      "passed": true,
+      "sloping_text_interior_verified": true,
+      "native_side_corner_deltas_preserved": true,
+      "original_tail_ray_verified": true,
+      "tail_angle_deg": 7.8292243458959145,
+      "tail_perpendicular_reach_px": 12.0,
+      "tail_base_width_px": 8.399978637695312,
+      "tail_dark_outline_verified": true,
+      "tail_inner_base_width_px": 6.45001220703125,
+      "tail_outer_base_width_px": 10.350021362304688,
+      "repeat_draw_exact": true,
+      "native_vertex_count_verified": true,
+      "native_fan_setup_verified": true,
+      "native_text_setup_verified": true,
+      "unrendered_float_fan_area_error": 0.0,
+      "native_integer_fan_verified": true,
+      "border_strip_uses_no_hub": true,
+      "fan_origin": [
+        296.03125,
+        115.25
+      ],
+      "fan_fill_matches_contour": true,
+      "single_shared_tip": true
+    },
+    {
+      "case": "p102071_350.0_205.0",
+      "shape": 139,
+      "selected": true,
+      "visible_lines": 2,
+      "center": [
+        350.0,
+        205.0
+      ],
+      "text_center_x": 338.5,
+      "passed": true,
+      "sloping_text_interior_verified": true,
+      "native_side_corner_deltas_preserved": true,
+      "original_tail_ray_verified": true,
+      "tail_angle_deg": 10.17940944316749,
+      "tail_perpendicular_reach_px": 12.0,
+      "tail_base_width_px": 8.400001525878906,
+      "tail_dark_outline_verified": true,
+      "tail_inner_base_width_px": 6.4499969482421875,
+      "tail_outer_base_width_px": 10.350006103515625,
+      "repeat_draw_exact": true,
+      "native_vertex_count_verified": true,
+      "native_fan_setup_verified": true,
+      "native_text_setup_verified": true,
+      "unrendered_float_fan_area_error": 0.0,
+      "native_integer_fan_verified": true,
+      "border_strip_uses_no_hub": true,
+      "fan_origin": [
+        257.78125,
+        182.75
+      ],
+      "fan_fill_matches_contour": true,
+      "single_shared_tip": true
+    },
+    {
+      "case": "p102071_363.0_205.0",
+      "shape": 139,
+      "selected": true,
+      "visible_lines": 2,
+      "center": [
+        363.0,
+        205.0
+      ],
+      "text_center_x": 338.5,
+      "passed": true,
+      "sloping_text_interior_verified": true,
+      "native_side_corner_deltas_preserved": true,
+      "original_tail_ray_verified": true,
+      "tail_angle_deg": 10.17940944316749,
+      "tail_perpendicular_reach_px": 12.0,
+      "tail_base_width_px": 8.400001525878906,
+      "tail_dark_outline_verified": true,
+      "tail_inner_base_width_px": 6.4499969482421875,
+      "tail_outer_base_width_px": 10.350006103515625,
+      "repeat_draw_exact": true,
+      "native_vertex_count_verified": true,
+      "native_fan_setup_verified": true,
+      "native_text_setup_verified": true,
+      "unrendered_float_fan_area_error": 0.0,
+      "native_integer_fan_verified": true,
+      "border_strip_uses_no_hub": true,
+      "fan_origin": [
+        270.78125,
+        182.75
+      ],
+      "fan_fill_matches_contour": true,
+      "single_shared_tip": true
+    }
+  ],
+  "all_registers_stack_manager_and_temporary_code_restored": true,
+  "native_instruction_verified": true,
+  "native_layer_order": [],
+  "natural_story_scene_verified": false,
+  "scope": "Synthetic associated-window native polygon/ABI and phase layer-reader tests; natural scene rendering remains unverified."
+}

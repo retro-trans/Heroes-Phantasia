@@ -80,7 +80,9 @@ def verify_original_span(original,output,patches):
     with original.open('rb') as a,output.open('rb') as b:
         pos=0
         while True:
-            old=a.read(1024*1024)
+            # Compare larger spans to reduce seeks between two large images
+            # stored on the same drive.
+            old=a.read(32*1024*1024)
             if not old:break
             proposed=bytearray(old)
             for off,value in patches.items():

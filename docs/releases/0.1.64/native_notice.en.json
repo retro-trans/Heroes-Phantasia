@@ -1,0 +1,281 @@
+{
+  "version": "0.1.64",
+  "iso_sha256": "e21779587e2af8dae1419733567a43a141051c52b93c263749ec9c988ea51d25",
+  "executable_sha256": "cc42a572033772f0d6a9b5045608b105ffbd19af48bfad204e2f21e386b84b13",
+  "module_base": 142622720,
+  "cases": [
+    {
+      "case": "null",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "empty",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "unrelated",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "exact_0",
+      "matched": true,
+      "passed": true
+    },
+    {
+      "case": "mismatch_0",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "truncated_0",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "exact_1",
+      "matched": true,
+      "passed": true
+    },
+    {
+      "case": "mismatch_1",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "truncated_1",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "exact_2",
+      "matched": true,
+      "passed": true
+    },
+    {
+      "case": "mismatch_2",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "truncated_2",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "exact_3",
+      "matched": true,
+      "passed": true
+    },
+    {
+      "case": "mismatch_3",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "truncated_3",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "exact_4",
+      "matched": true,
+      "passed": true
+    },
+    {
+      "case": "mismatch_4",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "truncated_4",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "exact_5",
+      "matched": true,
+      "passed": true
+    },
+    {
+      "case": "mismatch_5",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "truncated_5",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "exact_6",
+      "matched": true,
+      "passed": true
+    },
+    {
+      "case": "mismatch_6",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "truncated_6",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "exact_7",
+      "matched": true,
+      "passed": true
+    },
+    {
+      "case": "mismatch_7",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "truncated_7",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "exact_8",
+      "matched": true,
+      "passed": true
+    },
+    {
+      "case": "mismatch_8",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "truncated_8",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "exact_9",
+      "matched": true,
+      "passed": true
+    },
+    {
+      "case": "mismatch_9",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "truncated_9",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "exact_10",
+      "matched": true,
+      "passed": true
+    },
+    {
+      "case": "mismatch_10",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "truncated_10",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "exact_11",
+      "matched": true,
+      "passed": true
+    },
+    {
+      "case": "mismatch_11",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "truncated_11",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "exact_12",
+      "matched": true,
+      "passed": true
+    },
+    {
+      "case": "mismatch_12",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "truncated_12",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "exact_13",
+      "matched": true,
+      "passed": true
+    },
+    {
+      "case": "mismatch_13",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "truncated_13",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "exact_14",
+      "matched": true,
+      "passed": true
+    },
+    {
+      "case": "mismatch_14",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "truncated_14",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "exact_15",
+      "matched": true,
+      "passed": true
+    },
+    {
+      "case": "mismatch_15",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "truncated_15",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "exact_16",
+      "matched": true,
+      "passed": true
+    },
+    {
+      "case": "mismatch_16",
+      "matched": false,
+      "passed": true
+    },
+    {
+      "case": "truncated_16",
+      "matched": false,
+      "passed": true
+    }
+  ],
+  "installed_helper_and_all_keys_targets_exact": true,
+  "scratch_registers_and_stack_restored": true,
+  "natural_hq_playthrough_verified": false
+}

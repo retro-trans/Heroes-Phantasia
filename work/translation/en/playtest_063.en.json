@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "language": "en",
+  "rows": [
+    {
+      "id": "playtest_063_s999960_8",
+      "file": "btl/skit/s999960.bin",
+      "category": "reported_layout",
+      "target": "{17}2At half HP or more, press the{11}{17}2fallen ally's button to revive.{11}{17}2Revive at full HP for Hero Mode{11}{17}2and two turns of invincibility.{12}{0E}",
+      "status": "translated",
+      "notes": "Keeps the half-HP threshold, assigned button, full-HP Hero Mode and two invincible turns. Preserves all four style-2 rows."
+    },
+    {
+      "id": "playtest_063_p101150_8",
+      "file": "phase/bin/p101150.bin",
+      "category": "reported_layout",
+      "target": "{1C}Mitch{0E}{01}1 is the{11}{01}2,{11}you know!{12}{10}When they get serious,{11}the average cop or martial{11}artist can't touch them!{12}{0E}",
+      "status": "translated",
+      "notes": "Mitch boasts about the protagonist. Retains both player substitutions and both pages. Shorter spoken lines keep the combat comparison and fit the whole-owner width."
+    },
+    {
+      "id": "playtest_063_p101150_11",
+      "file": "phase/bin/p101150.bin",
+      "category": "reported_layout",
+      "target": "{1C}{01}1{0E}You taught me{11}how to use a spear,{12}{10}and sometimes said crazy{11}things about saving the world...{12}{0E}",
+      "status": "translated",
+      "notes": "The protagonist recalls their father teaching them to use a spear and telling them to save the world. Retains both pages, the trailing thought and the authored speaker anchor."
+    },
+    {
+      "id": "playtest_063_p101151_8",
+      "file": "phase/bin/p101151.bin",
+      "category": "reported_layout",
+      "target": "{1C}Mitch{0E}{01}1 is the{11}{01}2,{11}you know!{12}{10}When they get serious,{11}the average cop or martial{11}artist can't touch them!{12}{0E}",
+      "status": "translated",
+      "notes": "Mitch boasts about the protagonist. Retains both player substitutions and both pages. Shorter spoken lines keep the combat comparison and fit the whole-owner width."
+    },
+    {
+      "id": "playtest_063_p101151_11",
+      "file": "phase/bin/p101151.bin",
+      "category": "reported_layout",
+      "target": "{1C}{01}1{0E}You taught me{11}how to use a spear,{12}{10}and sometimes said crazy{11}things about saving the world...{12}{0E}",
+      "status": "translated",
+      "notes": "The protagonist recalls their father teaching them to use a spear and telling them to save the world. Retains both pages, the trailing thought and the authored speaker anchor."
+    },
+    {
+      "id": "playtest_063_d09_episode_2",
+      "file": "fld/event/d09.evt",
+      "category": "field_notice",
+      "target": "{1A}2{17}2Episode 2{11}{17}2The Hero's Successor{12}{0E}",
+      "status": "translated",
+      "notes": "Retains the original row count and formatting. Uses the established English title or character name."
+    },
+    {
+      "id": "playtest_063_d09_louie_join",
+      "file": "fld/event/d09.evt",
+      "category": "field_notice",
+      "target": "{1A}5Louie's group joined the party!{12}{0E}",
+      "status": "translated",
+      "notes": "Retains the original row count and formatting. Uses the established English title or character name."
+    }
+  ]
+}

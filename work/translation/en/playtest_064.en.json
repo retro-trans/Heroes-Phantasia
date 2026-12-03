@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "language": "en",
+  "rows": [
+    {
+      "id": "playtest_064_EBOOT_94760_21",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "Review Team",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_94760_123",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "Auto Chain On",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_94760_124",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "Auto Chain Off",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_94760_128",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "Alert",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_94760_129",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "On",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_94760_130",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "Off",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_94760_151",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "Apply to All",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_94760_161",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "Edit",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_94760_167",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "By Series",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_94760_182",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "Atk Order",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_94760_193",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "Set All",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_94760_213",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "Swap Sides",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_94760_214",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "Swap Rows",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_94760_215",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "Swap Member",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_94760_223",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "Units",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_94760_226",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "Change Member",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_95450_17",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "Set automatic{0E}",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_95450_18",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "Chain Actions.{0E}",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_95450_63",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "{1A}1{17}2[Apply to All]{11}{11}{17}2{16}08Caution{16}04{11}{17}2{16}08Applies to every character.{16}04{0E}",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_EBOOT_962e0_78",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "Merc Might",
+      "status": "translated",
+      "notes": "Compact English for the reported menu. Original control and pointer types retained."
+    },
+    {
+      "id": "playtest_064_d09_amelia_zelgadis",
+      "file": "fld/event/d09.evt",
+      "category": "field_notice",
+      "target": "{1A}5Amelia and Zelgadis joined!{12}{0E}",
+      "status": "translated",
+      "notes": "Uses the established names and preserves the single native notice row."
+    },
+    {
+      "id": "playtest_064_p102070_11",
+      "file": "phase/bin/p102070.bin",
+      "category": "reported_dialogue_layout",
+      "target": "{1C}Princess Serish{0E}Yes. I'm Serish, rightful heir{11}to the Soon royal family.{12}{0E}",
+      "status": "translated",
+      "notes": "Serish confirms her identity and rightful place in the Soon royal family. The complete meaning fits in two lines without the original layout padding."
+    },
+    {
+      "id": "playtest_064_p102071_11",
+      "file": "phase/bin/p102071.bin",
+      "category": "reported_dialogue_layout",
+      "target": "{1C}Princess Serish{0E}Yes. I'm Serish, rightful heir{11}to the Soon royal family.{12}{0E}",
+      "status": "translated",
+      "notes": "Serish confirms her identity and rightful place in the Soon royal family. The complete meaning fits in two lines without the original layout padding."
+    }
+  ]
+}

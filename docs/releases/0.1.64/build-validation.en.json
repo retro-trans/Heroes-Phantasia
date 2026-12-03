@@ -1,0 +1,22 @@
+{
+  "version": "0.1.64",
+  "sha256": "e21779587e2af8dae1419733567a43a141051c52b93c263749ec9c988ea51d25",
+  "nested_assets": [
+    "menu/TitleMenu_Data.bin",
+    "phase/bin/p102070.bin",
+    "phase/bin/p102071.bin",
+    "resident/ALLResidentLIM.bin",
+    "resident/ALLResidentNML.bin"
+  ],
+  "menu_strings": 20,
+  "notices": 17,
+  "unchanged_archive_rows": 5181,
+  "original_field_event_exact": true,
+  "installed_knowledge_slots_verified": true,
+  "photographed_reward_route_verified": false,
+  "layout_counts": {
+    "fit": 29722,
+    "overflow": 89,
+    "unverified": 125
+  }
+}

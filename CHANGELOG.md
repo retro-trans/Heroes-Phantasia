@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.1.64 - 2026-12-02 (Brave, Equip and Episode 2 playtest fixes)
+
+- Restores white alpha masks for the Normal, Special and Accessory tabs in both resident atlases, so selected labels can be tinted without an opaque outline.
+- Uses the compact move name Merc Might in the shared move table and translates the reported Brave, Equip, formation and field Alert controls.
+- Fits Serish's complete introduction inside both original bubble interiors and translates Amelia and Zelgadis's joining notice.
+- Builds a local test ISO with the matching title stamp. The photographed Knowledge reward needs a matching save to reproduce. See `docs/PLAYTEST_064.md` for the installed-text checks and remaining playback scope.
+
+- User authorized public release on 2026-12-03. The package includes the original-disc patch and an upgrade from published v0.1.62. Both target the reviewed v0.1.64 ISO.
+
+## 0.1.63 - 2026-12-02 (HQ dialogue, battle tutorial and Episode 2 notices)
+
+- Reflows Mitch's two pages and the protagonist's spear recollection in both HQ routes. Keeps runtime name substitutions and uses Mitch's settled speech pose throughout the bubble position track.
+- Keeps the revival tutorial within four centered rows and preserves the half-HP threshold, button action and two turns of Hero Mode invincibility.
+- Translates the Episode 2 title and Louie's party notice using the existing field notice remap. Preserves the original row counts and loaded executable segment sizes.
+- Builds a local test ISO with the matching title stamp. See `docs/PLAYTEST_063.md` for verification and hardware scope.
+
 ## 0.1.62 — 2026-11-05 (Adloaz transition crash)
 
 - Fixes the Party Menu unlock notice after the portal movie. The native owner allocates one row before the late English remap; the previous two-line replacement attempted a virtual call through a nonexistent second row.

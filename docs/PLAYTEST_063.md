@@ -1,0 +1,24 @@
+# HQ dialogue, battle tutorial and Episode 2 playtest fixes
+
+The seven photographs were reported from public v0.1.62. They identify two HQ dialogue owners, a battle revival tutorial and two Japanese field notices. The other battle frame shows the existing ATK and DEF indicators, the Commands label and Asuka's masked EP value. The reported defect was text outside its box. No HUD change is included.
+
+| Report | Installed resource | Change |
+| --- | --- | --- |
+| Mitch, both pages | `p101150.bin` and `p101151.bin`, reference 8 | Keeps the name and epithet substitutions. Uses three shorter lines on each page and sets all three position keys to the existing settled pose. |
+| Shinobu's spear recollection | Same pair, reference 11 | Reflows both pages into two lines. The shape and authored position track stay the same. |
+| Asuka battle revival tutorial | `btl/skit/s999960.bin`, reference 8 | Four centered lines, with a conservative worst-case width of 403 PSP pixels per line. |
+| Episode 2 title and Louie's group joining | `fld/event/d09.evt` | “Episode 2 / The Hero's Successor” and “Louie's group joined the party!” retain the original two-row and one-row allocations. |
+
+Mitch's shared width reached 429 pixels in v0.1.62. Substituting runtime names selects the game's 13-pixel width calculation for the entire owner, including the later page of ordinary English. The new maximum is 338 pixels with the largest supported name and epithet. Both pages fit the model at the settled position with every supported name width. Mitch's settled tail endpoint and direction carry over. The two earlier position keys use that same endpoint, while the portrait track, key times and shape are preserved. The spear recollection uses at most 203 pixels with the installed variable-width font.
+
+Accuracy review compared the installed rows with the original resource rows. Mitch praises the protagonist's title and says an ordinary police officer or martial artist cannot match them when they get serious. The following recollection links the father's spear lessons to his remarks about saving the world. The tutorial explains the minimum half-HP threshold, the corresponding button, and two turns of invincibility when revived at full HP. The Episode 2 title uses the established quest title. “Louie's group” covers the people named collectively in the original. The editorial pass shortened the on-screen lines while keeping these details. Final proofreading checked spelling, punctuation, name substitutions, all four tutorial styles and the original notice line and page controls.
+
+The executable adds two entries to the existing exact-match notice table. It relocates the database discovery lookup key within the same owned allocation to make room for the table. Four data-pointer relocations are added. Executable instructions, all previously loaded segment sizes and all original relocation records remain byte-identical. The archive builder relocates the modified text blobs so their lengths can change without overwriting adjacent records. The original Episode 2 event bytecode is preserved.
+
+The 16 notice mappings pass 4,260 instruction-model cases across three load addresses, including unrelated notices, truncated inputs and exact matches. Twelve native geometry fixtures in PPSSPP 1.20.4 pass for the revised HQ pages and authored positions using the unchanged, installed v0.1.62 geometry routines. They check text origins, the sloped white interior, the tail endpoints and repeat draws. The inherited row-allocation and dialogue corpus guards apply to the final build.
+
+The final corpus guard reports 29,720 modeled fits, 89 retained maximum-name risks and 127 unsupported references. The two Mitch owners moved from the retained risk list to fit. The ISO SHA-256 is `bb391bd7b1e5234b4a5b7721d3f506988aaf1fc79e72aa4a8f7759e8883d25f7`. ISO readback verifies both HQ resources, the tutorial, the executable and the title asset. A fresh PPSSPP boot checks every relocated notice pointer and its payload, and the title displays v0.1.63 above the project credit. Evidence is in `work/ui/dialogue/0.1.63/`.
+
+Prepare with `tools/prepare_playtest_063.py --write`, build with `tools/build_playtest_063.ps1 -Write`, then read back the installed corrections with `tools/verify_playtest_063.py`. The preparation and builder use the exact v0.1.62 archive and executable as inputs. For ISO recovery, the published v0.1.61 and v0.1.62 full patches take the original Japanese ISO. The local v0.1.60 rollback patch takes the exact published v0.1.61 ISO. Its source and target hashes are recorded in `work/output/0.1.60-local-patch/archive.en.json`.
+
+This is an emulator test candidate. The added PRX data relocations and the changed bubble position track still need natural scene playback and physical PSP verification. The photo's device was not identified. Preserve ordinary in-game saves and boot the new image before testing.
