@@ -1,0 +1,31 @@
+{
+  "version": "0.1.64",
+  "source_commit": "df1c3953fe251a53361246daabd8f86dc2d07280",
+  "catalog_sha256": "c1a13f55f9562800fdff3294d3d8472fd38cfd9906ea65bcfb5f1e7a4c2a3ed2",
+  "public": false,
+  "routes": {
+    "original": [
+      "Heroes-Phantasia-English-0.1.64.xdelta"
+    ],
+    "0.1.62": [
+      "Heroes-Phantasia-English-0.1.62-to-0.1.64.xdelta"
+    ],
+    "0.1.61": [
+      "Heroes-Phantasia-English-0.1.61-to-0.1.62.xdelta",
+      "Heroes-Phantasia-English-0.1.62-to-0.1.64.xdelta"
+    ],
+    "0.1.50": [
+      "Heroes-Phantasia-English-0.1.50-to-0.1.61.xdelta",
+      "Heroes-Phantasia-English-0.1.61-to-0.1.62.xdelta",
+      "Heroes-Phantasia-English-0.1.62-to-0.1.64.xdelta"
+    ],
+    "0.1.45": [
+      "Heroes-Phantasia-English-0.1.45-to-0.1.50.xdelta",
+      "Heroes-Phantasia-English-0.1.50-to-0.1.61.xdelta",
+      "Heroes-Phantasia-English-0.1.61-to-0.1.62.xdelta",
+      "Heroes-Phantasia-English-0.1.62-to-0.1.64.xdelta"
+    ]
+  },
+  "current_version_no_op": true,
+  "unknown_hash_rejected": true
+}

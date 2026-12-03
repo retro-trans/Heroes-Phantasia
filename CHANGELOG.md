@@ -9,6 +9,8 @@
 
 - User authorized public release on 2026-12-03. The package includes the original-disc patch and an upgrade from published v0.1.62. Both target the reviewed v0.1.64 ISO.
 
+- Published v0.1.64 as Latest. Both patches reproduce the reviewed ISO and all five uploaded assets match the local package. Retro Trans Tools catalog refresh 47146826179 passed, including direct and historical upgrade routes.
+
 ## 0.1.63 - 2026-12-02 (HQ dialogue, battle tutorial and Episode 2 notices)
 
 - Reflows Mitch's two pages and the protagonist's spear recollection in both HQ routes. Keeps runtime name substitutions and uses Mitch's settled speech pose throughout the bubble position track.

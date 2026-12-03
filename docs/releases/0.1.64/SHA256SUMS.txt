@@ -1,0 +1,4 @@
+ba799cae5ef00b6f4d8c7a81b3bde1fbbdb18a3c726a97b34b114dcc3f4de622  BUILD-MANIFEST.json
+1b87ec8e8793d6b1d381653c756548bb496ed22bb47ee4dbd336ae98faf66229  Heroes-Phantasia-English-0.1.62-to-0.1.64.xdelta
+f60f77b70cf091535b57f6f5160f26cec68e9599a409ddfa1ce8492569610b1d  Heroes-Phantasia-English-0.1.64.xdelta
+0247fd3e23901ac7f7fedc7b78a1b0b0ddc83de5fa24ac52a1dc17c244099808  VALIDATION.json
