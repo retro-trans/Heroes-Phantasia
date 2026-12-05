@@ -1,0 +1,1120 @@
+{
+  "notices": [
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 62707,
+      "source_sha256": "0c8119efc4091039564b9a1fa6f31fe055ee6fe9896073c06d40bb2991023fca",
+      "category": "field_notice",
+      "target": "{1A}5The elevator seems to be out of service...{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 63266,
+      "source_sha256": "0c8119efc4091039564b9a1fa6f31fe055ee6fe9896073c06d40bb2991023fca",
+      "category": "field_notice",
+      "target": "{1A}5The elevator seems to be out of service...{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 67913,
+      "source_sha256": "7812f93d94a310d2b9c6f58c8c0a77f417e86d11180eeb4bba98af437a2da3f3",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 1{11}{17}2The First Investigation Request{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 72410,
+      "source_sha256": "a44f18efefada8a6258b09153026934e46e93654c23fd19ed826016037d4ff86",
+      "category": "party",
+      "target": "{1A}5Lina and Gourry have joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 72676,
+      "source_sha256": "83c94ed01489feaabfeef803cd7adb303e528f9a80ad4b24d12e8e3c6ca49699",
+      "category": "field_notice",
+      "target": "{1A}5{01}1 checked the database.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 72867,
+      "source_sha256": "02f767b5d2cc8f26f1a1c542244b7774d789fb88641a440b8613d11911086081",
+      "category": "field_notice",
+      "target": "{1A}2{01}1 found hidden{11}files in the database!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 77309,
+      "source_sha256": "804db9f4c1d94ac296ab4d5bf08ed6c8c843618ffacdd8f08ccdcef29235bcc8",
+      "category": "unlock",
+      "target": "{1A}5Destination \"Mining Site\" has been unlocked.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 78535,
+      "source_sha256": "55ccd53ba0931361cf1a0a9ee5c47fcca205cc6ca63685c008de12e0cddc45a0",
+      "category": "unlock",
+      "target": "{1A}5Destination \"HOLD Headquarters\" has been unlocked.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 80169,
+      "source_sha256": "53a1e54d7030d364c39954cd9c01f4b726b6cfa3349331e250129374fd536f5b",
+      "category": "party",
+      "target": "{1A}5Saya, Yomiko, Mai and the others have joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 80266,
+      "source_sha256": "0c450822f6a9e8dedab589c1b54f86e4ebad2ac5dee9e0f95e4edb6713f19ed7",
+      "category": "unlock",
+      "target": "{1A}6{01}1 can now form a unit with Saya and Hagi.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 80352,
+      "source_sha256": "a456ce70aa625064fdc4e556816f2f1dc88698784390df7ae028044e7ec1e8db",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 14{11}{17}2The Girl with the Meteor Core{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 80910,
+      "source_sha256": "2410a4468ada820a0df2adbc972fb2922661b65de4afaf2958a0f6a2ab050c39",
+      "category": "party",
+      "target": "{1A}5Suou has joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 81864,
+      "source_sha256": "9d3a18a20edac81007c1c2cd651f98c89df71ec0b5465b3d71ab565b6d51e23c",
+      "category": "party",
+      "target": "{1A}5Giroro, Tamama and Hei joined!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 82671,
+      "source_sha256": "c5eeca483239867694fdc74808c8aea0a70c28fbd8fcb8cb6c111ccfcd90c91d",
+      "category": "party",
+      "target": "{1A}5Cougar has joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 82993,
+      "source_sha256": "5009a3a3a7fa381ef658903c04f66d7ec10cd8458e3571c61300611d64ffc2a7",
+      "category": "field_notice",
+      "target": "{1A}5I need to head to the Data Room to get more information!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 83067,
+      "source_sha256": "0fb459d8690113b15d6dea69e5d3ff777fae565ed5cf2abe32078add78d41830",
+      "category": "field_notice",
+      "target": "{1A}5I need to escape as quickly as possible!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 83197,
+      "source_sha256": "5009a3a3a7fa381ef658903c04f66d7ec10cd8458e3571c61300611d64ffc2a7",
+      "category": "field_notice",
+      "target": "{1A}5I need to head to the Data Room to get more information!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 83271,
+      "source_sha256": "0fb459d8690113b15d6dea69e5d3ff777fae565ed5cf2abe32078add78d41830",
+      "category": "field_notice",
+      "target": "{1A}5I need to escape as quickly as possible!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d01.evt",
+      "offset": 83384,
+      "source_sha256": "90b2a355e1e2def17232d2075ba543ad8bcdca1f07c92bde241522d88b046a6d",
+      "category": "field_notice",
+      "target": "{1A}5I need to head to the Data Room before escaping!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d02.evt",
+      "offset": 34385,
+      "source_sha256": "6dd2d7505dc16feb3d6a69b90b67f06073c865ab177bdd5593365f3853f1a696",
+      "category": "party",
+      "target": "{1A}5Yomiko joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d02.evt",
+      "offset": 34490,
+      "source_sha256": "1ac0ded4dab78d789062381d51e6c476d7e8c74a030366846e01fcf4a728344f",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 10{11}{17}2Back to Fuuka Academy{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d02.evt",
+      "offset": 45707,
+      "source_sha256": "8666b2e614b4ae496c12eacf2130477c08fd15664baf9591ba9bb09aea0fb27a",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 7{11}{17}2Infiltrating Fuuka Academy{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d02.evt",
+      "offset": 48703,
+      "source_sha256": "a4489322ad338f932e0b686349d295b3f407cccbe9d36536602ff9d32f9c8d9a",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Forest Around Fuuka Academy.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d02.evt",
+      "offset": 50517,
+      "source_sha256": "72278798af919bfb546ab11fed1dc30956a6f1c7483d7d97767145f2166d4752",
+      "category": "party",
+      "target": "{1A}5Saya joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d02.evt",
+      "offset": 51437,
+      "source_sha256": "0f86d40cb333da7141ecbcc53cb388bcdd83f8ad91d4e38749c96b52310f0aed",
+      "category": "party",
+      "target": "{1A}5Hagi and Nancy joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d02.evt",
+      "offset": 51518,
+      "source_sha256": "2d5faf6bef3b9b8dda5d495846cbc5a69b7d449eeab1ae4182f875a4ebfb919f",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Searrs Foundation Research Facility.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d02.evt",
+      "offset": 52807,
+      "source_sha256": "d2279cca19aee8f1dd9f72dfbcfadc63836518d57ffff566db53c3ed115d66c2",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 17{11}{17}2Fuuka Academy Targeted{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d02.evt",
+      "offset": 55777,
+      "source_sha256": "2cf217d7865d3c362b562570124fb39b38e7e437db2efc7258a0aec716e08e56",
+      "category": "party",
+      "target": "{1A}5Saya, Hei, Suou, Natsuki, and Mikoto left the party.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d02.evt",
+      "offset": 56531,
+      "source_sha256": "5ca886d2cc8ff8ca713de7e1917feed5c7599f0d512e57034421557771d0f84a",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 26{11}{17}2The Obsidian Lord Appears{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d02.evt",
+      "offset": 57986,
+      "source_sha256": "6a198518dd5a7ae74d7a22c21061a9c27c2d49b0b8d062345691f5141d6627d6",
+      "category": "party",
+      "target": "{1A}5Saya, Hei, Suou, and Natsuki joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d04.evt",
+      "offset": 45929,
+      "source_sha256": "c6b4da0ae2c19989bf85736abc299d9d0a033419384ed3890a46c9339f1bb31b",
+      "category": "field_notice",
+      "target": "{1A}5A tall grandfather clock ticks softly...{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d04.evt",
+      "offset": 46004,
+      "source_sha256": "e7216d99b9cfd53336ce234ee509657376c240f940fc77703dc1944d979e5749",
+      "category": "field_notice",
+      "target": "{1A}2{17}2Found a switch beside the clock.{11}{17}2Flipped the switch!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d04.evt",
+      "offset": 58407,
+      "source_sha256": "a04dd80538003ca583b6536505440845140f168c79b3bdc25578ede6fe51688b",
+      "category": "field_notice",
+      "target": "{1A}5Challenge run cleared!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d04.evt",
+      "offset": 58523,
+      "source_sha256": "a33625623599df9d347cd3b6608aded0c6a899325f6030bf484fe60fec371853",
+      "category": "field_notice",
+      "target": "{1A}5Saving clear data.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d05.evt",
+      "offset": 25657,
+      "source_sha256": "4c16759618148bcf2733a462e188ddcd3253a0af476953fe4c2b72be600b47c1",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 29{11}{17}2Seeking Power{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d05.evt",
+      "offset": 27677,
+      "source_sha256": "efc2a69b8aacc8e31ed90df467e03ebd27901a2958461f34ca72c26a38ff8305",
+      "category": "unlock",
+      "target": "{1A}6{01}1 can now form a unit with Kazuma's group.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d06.evt",
+      "offset": 58401,
+      "source_sha256": "71e9fcf724d75b77aad41edf7b9ececf8da6950dd28374a76bab3decd5a935c4",
+      "category": "party",
+      "target": "{1A}5Orphen, Cleao, and Majic joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d06.evt",
+      "offset": 60546,
+      "source_sha256": "3ce1339056ac66f819949d64f8303db0e40fe295ad75bbf3f461ed23bb6faf4e",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Found all the research materials!{12}{10}{1A}5{17}2Request completed!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d06.evt",
+      "offset": 60823,
+      "source_sha256": "b683d18e891e6eb64ff6c15d9c303c614a29e043e4e3e358f78c861f2b8b0385",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Found research materials!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d06.evt",
+      "offset": 61070,
+      "source_sha256": "b683d18e891e6eb64ff6c15d9c303c614a29e043e4e3e358f78c861f2b8b0385",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Found research materials!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d07.evt",
+      "offset": 11383,
+      "source_sha256": "48f3a95aba4ae17aa2d23a1ddfbe6923f35ccbc4f5bd93d0d8f37ec2ba34b293",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 20{11}{17}2A Miser's Misfortune{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d08.evt",
+      "offset": 20307,
+      "source_sha256": "087df0c812523739b98ef01abf6f324182c1900f4ee25e17ed7b86c9002b314d",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 24{11}{17}2The Feeding Period Arrives{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d08.evt",
+      "offset": 20986,
+      "source_sha256": "7fe60d5fc41a0985ceaab4375664bcfc290258cc794e8e4fbad166d572205878",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Cave of Savage Beasts.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 58632,
+      "source_sha256": "4f7b340f2512ba5ad91e8db7c3e158a59dfd89c92c4496174f57dbf768b6fbbc",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 5{11}{17}2The Monster of Despair{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 58803,
+      "source_sha256": "eb4aa1988d6af64e5eca1875b6636c231a7201e7cdea3d28208587cce9aaa089",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 4{11}{17}2The One in the Forest of Encounters...{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 66712,
+      "source_sha256": "9de45f52acfa32bbc01315cb03087a3f4f55c23daaefb1768beb470990d3dbcc",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 2{11}{17}2The Hero's Successor{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 68294,
+      "source_sha256": "1654dacc3cc348fb77a1f226689c9aad0d17840372f77de7ad0ce9f5306f4b03",
+      "category": "party",
+      "target": "{1A}5Louie's group joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 69814,
+      "source_sha256": "8716988124c94000f7bf94802ef168eeb6a69e255937747e022f4235f6613236",
+      "category": "party",
+      "target": "{1A}5Amelia and Zelgadis joined!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 72193,
+      "source_sha256": "54435b8e0708f1aeaf7050583dec28fca52853bd7f0f320a655fcdfc610651c2",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 3{11}{17}2Red Mist{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 75739,
+      "source_sha256": "8444d69bb4f5fddbe4cb4c5226f69f4871b0ae5f5cd30879e111dd2a5f0acf2d",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Cave of the Red Mist.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 76992,
+      "source_sha256": "36e82ce5332e05cdbaa5543c9189638a60c8a8a13d3bbc6abc6c5566e568afad",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to {02}7006.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 79404,
+      "source_sha256": "ea16b4332994c49c2a480bb9b9bf3cd000b0f797807706a038dbca1c8664ae2e",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Royal Labyrinth.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 81214,
+      "source_sha256": "b530c89ac3354f516a88d13ec330e0236a159cb8995234c2e88d56b806c00ec1",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 16{11}{17}2The Black Sorcerer and the Alter User{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 83767,
+      "source_sha256": "c2009ecb0a0d7affa3854d6af042d5cc2274e213ae13c8b74f2a0e9286e46e43",
+      "category": "unlock",
+      "target": "{1A}6{01}1 can now form a unit with Sergeant Keroro's group.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 83868,
+      "source_sha256": "d76ae9617f6931240f1e1296d734459bdd215c80a2be9b17f53728fc9cccb281",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to I-Jin Base and Cave of Sorcery.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 83969,
+      "source_sha256": "a8812f1a0a88a6645268e10d42d165d3f33d4d09854e0e5287ba7183fc9b47b3",
+      "category": "unlock",
+      "target": "{1A}6You can now create custom soundtrack folders for each character.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 84256,
+      "source_sha256": "dc474326eeb532e4356c300909ea9d7f09d19a932749bdf22134c72badbadf60",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Forest of Rejection.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 84476,
+      "source_sha256": "23f4f6e88c1d54f5915f32c31041b2c48ec09f7be9a89cb9c67d8a44a3825f16",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Shining Valley.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 85651,
+      "source_sha256": "f513a68dcb428ae7ec93ea465e4f3d053e9222f1f0a1a56bf2e86b93897ee6a8",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Silver Forest.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 86180,
+      "source_sha256": "80befcfefa40efb92d91c7540b9fa17f7ea77a513906581da29eb11b8eb3fa07",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Cave of the Dragon Horde.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d09.evt",
+      "offset": 86415,
+      "source_sha256": "57bc80016d914695cf8260e1c3c975c75e0c4661b6c810dae735b70e2de3ffa6",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Crimson Valley.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d10.evt",
+      "offset": 21016,
+      "source_sha256": "ab87926e541ae8e1ceaba18509853f14f293e992d8aa591b37be1256ff0251ce",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 15{11}{17}2Reunion{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d10.evt",
+      "offset": 22261,
+      "source_sha256": "93982d503456e36240ed4500c54eec681a915f43a37adedd32d2c0a641fe722b",
+      "category": "party",
+      "target": "{1A}5Sergeant Keroro, Lina, Louie, and the others joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d10.evt",
+      "offset": 23532,
+      "source_sha256": "3532fa7bef1d4cbd1f37d457a9caea73314673f917371d2e35f4a14c1b1d2043",
+      "category": "party",
+      "target": "{1A}5Ryuho joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d10.evt",
+      "offset": 25518,
+      "source_sha256": "e4cc3bb9694ef389a4cb0b5f0a02d692f1632eeefd01a9ce6b87a8046b758f70",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Request completed!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d11.evt",
+      "offset": 27496,
+      "source_sha256": "91b468448e6757a28ed8017b6e44876b53746c210112eb3640190f23b8b558ae",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 9{11}{17}2Attack! Keronians{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d11.evt",
+      "offset": 28508,
+      "source_sha256": "f24cf81c5c9d485a44bf20cdf45d1c02fb54326efeae83a26d0a3462f20f9097",
+      "category": "party",
+      "target": "{1A}5Private Second Class Tamama, Corporal Giroro, and Natsuki joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d11.evt",
+      "offset": 29828,
+      "source_sha256": "08e57d95b638b09f6dd2adf587b0cd8daaf5383f2cc5346f13e04083a71403fb",
+      "category": "party",
+      "target": "{1A}5Private Second Class Tamama, Corporal Giroro, and Natsuki left the party.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d11.evt",
+      "offset": 30534,
+      "source_sha256": "f72a1b88cae4557b5a559169d11b3034556566053b1fa8c877f3b2b23f137bbb",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Collected river water!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d11.evt",
+      "offset": 30696,
+      "source_sha256": "e4cc3bb9694ef389a4cb0b5f0a02d692f1632eeefd01a9ce6b87a8046b758f70",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Request completed!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d11.evt",
+      "offset": 30804,
+      "source_sha256": "f72a1b88cae4557b5a559169d11b3034556566053b1fa8c877f3b2b23f137bbb",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Collected river water!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d11.evt",
+      "offset": 31130,
+      "source_sha256": "f72a1b88cae4557b5a559169d11b3034556566053b1fa8c877f3b2b23f137bbb",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Collected river water!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d12.evt",
+      "offset": 21586,
+      "source_sha256": "b3ef4a6a6524777ea366b2a3f4dbd4102804ff9137e9192bc7c155197b4f8067",
+      "category": "party",
+      "target": "{1A}5Mai and Mikoto joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d12.evt",
+      "offset": 22214,
+      "source_sha256": "4e41b36400a424d4558bcdc9d16714c64901814bc63b16fd816a33a0b655bafa",
+      "category": "party",
+      "target": "{1A}5Mai and Mikoto left the party.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d12.evt",
+      "offset": 24740,
+      "source_sha256": "57528fd3e711b9bb470094a0c888ff72d6748a39e5cb55fd22f203a59dd228d1",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Recovered the cell phone!{12}{10}{1A}5{17}2Request completed!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d14.evt",
+      "offset": 26186,
+      "source_sha256": "ea41e01b8293efb0d055b4a3a268879931a1489c76c5cd5cf80be317a61629ee",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 25{11}{17}2Those Who Seek the Red Mist{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d14.evt",
+      "offset": 28086,
+      "source_sha256": "0e08287cd698ebf976c48ec610fe42eb5b76e581e8afae854978448eb48bc08b",
+      "category": "unlock",
+      "target": "{1A}6{01}1 can now form a unit with Yomiko's group.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d15.evt",
+      "offset": 33770,
+      "source_sha256": "9648f93b5e83f84c0d6013f0abbc61e02384bdfc91bcfc2b8c6de5dc278def47",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 6{11}{17}2A Joint Investigation Request{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d15.evt",
+      "offset": 41547,
+      "source_sha256": "6904b18f08836de1dcc61b0c1bca820bc8edf02bf371530e89f9b8e8c8fdfb98",
+      "category": "party",
+      "target": "{1A}5Yomiko and Drake joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d15.evt",
+      "offset": 41616,
+      "source_sha256": "b36ba45f5b425bdb3a6b7d9b6b58093aa2e099acdc300c3b58a550cbc1c3521e",
+      "category": "field_notice",
+      "target": "{1A}6Before I investigate,{11}I need to speak to a British Library{11}Special Operations agent.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d15.evt",
+      "offset": 41784,
+      "source_sha256": "b36ba45f5b425bdb3a6b7d9b6b58093aa2e099acdc300c3b58a550cbc1c3521e",
+      "category": "field_notice",
+      "target": "{1A}6Before I investigate,{11}I need to speak to a British Library{11}Special Operations agent.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d15.evt",
+      "offset": 42937,
+      "source_sha256": "e65cc0f0bda586ac87446d9edc5f7cf4995b8677135648d5831d54c14923bb1a",
+      "category": "party",
+      "target": "{1A}5Midori joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d15.evt",
+      "offset": 45787,
+      "source_sha256": "5807dc3741709990a378671b466f30847522db2a21afd8b11c80ee0f0f198523",
+      "category": "party",
+      "target": "{1A}5Yomiko, Drake, and Midori left the party.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d15.evt",
+      "offset": 47169,
+      "source_sha256": "e4cc3bb9694ef389a4cb0b5f0a02d692f1632eeefd01a9ce6b87a8046b758f70",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Request completed!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d16.evt",
+      "offset": 33067,
+      "source_sha256": "fb522aa4daad100416c6a0d1f368e2269991ff9b1d7c09c9b9af83bd121fa8b6",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Fuuka Academy.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d16.evt",
+      "offset": 34395,
+      "source_sha256": "6065a773fc2e77c9136c7252e37d64047d4b57770b3b9cd5bb0d1f01dad358a0",
+      "category": "party",
+      "target": "{1A}5Mai, Natsuki, and Mikoto joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d16.evt",
+      "offset": 35467,
+      "source_sha256": "846a8ee27a8e0661564a3948f0a91b557a15884f25561a86eca0edf973be51f3",
+      "category": "party",
+      "target": "{1A}5Saya, Yomiko, and Mai's group left the party.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d16.evt",
+      "offset": 38239,
+      "source_sha256": "e4cc3bb9694ef389a4cb0b5f0a02d692f1632eeefd01a9ce6b87a8046b758f70",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Request completed!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d17.evt",
+      "offset": 29714,
+      "source_sha256": "0c914bd29314a2d518b8f38c4961d0b39855ccaa0eaae4ab686612f9633bf919",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 18{11}{17}2Infiltrating the Abandoned Factory{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d17.evt",
+      "offset": 31566,
+      "source_sha256": "6bbc3d1496d625248aef77c5a4ee3cdd94b60721900ad67f8a84d9e10e45d93b",
+      "category": "unlock",
+      "target": "{1A}6{01}1 can now form a unit with Hei and Suou.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d17.evt",
+      "offset": 32211,
+      "source_sha256": "a21ec869091eae9d49ce6db01a40569a1854d1ba12818fbe5fb0da3021dfdd68",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Recovered all the discs!{12}{10}{1A}5{17}2Request completed!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d17.evt",
+      "offset": 32488,
+      "source_sha256": "c6fc7aec5cbd25b1916da30d6542c70999c9628ccf8de97dd4950dcd2d0751be",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Recovered a disc!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d17.evt",
+      "offset": 32699,
+      "source_sha256": "c6fc7aec5cbd25b1916da30d6542c70999c9628ccf8de97dd4950dcd2d0751be",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Recovered a disc!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d18.evt",
+      "offset": 31492,
+      "source_sha256": "02796aa746fb9540fc161c004db3265c7e8f45dada4eab97b6d2161a95198b94",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 19{11}{17}2Operation: Recover Joel's Diary{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d18.evt",
+      "offset": 36125,
+      "source_sha256": "e4cc3bb9694ef389a4cb0b5f0a02d692f1632eeefd01a9ce6b87a8046b758f70",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Request completed!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d19.evt",
+      "offset": 29028,
+      "source_sha256": "db63628665f0ac309f481443f2d7ced38e3d0dbfe0b23bde03964e55cc907f96",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 13{11}{17}2Escape from Prison{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d19.evt",
+      "offset": 29870,
+      "source_sha256": "e082f738c63b5699bd49ca6e0a99f8e4f3f0307553e8d5f511b795be8926e97a",
+      "category": "party",
+      "target": "{1A}5Mai's group joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d19.evt",
+      "offset": 33197,
+      "source_sha256": "53a1e54d7030d364c39954cd9c01f4b726b6cfa3349331e250129374fd536f5b",
+      "category": "party",
+      "target": "{1A}5Saya, Yomiko, Mai and the others have joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d19.evt",
+      "offset": 34763,
+      "source_sha256": "846a8ee27a8e0661564a3948f0a91b557a15884f25561a86eca0edf973be51f3",
+      "category": "party",
+      "target": "{1A}5Saya, Yomiko, and Mai's group left the party.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d19.evt",
+      "offset": 35425,
+      "source_sha256": "4edefb9bfb754561832e2571b0668a10dd69d67bc534aab3ffe96146347bac09",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Recovered all the luggage!{12}{10}{1A}5{17}2Request completed!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d19.evt",
+      "offset": 35662,
+      "source_sha256": "1aae74cc4a30d4923cfe0c4eccefeb06a85701ae4bb6ca2bbaa88bc887f4b0b1",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Recovered some luggage!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d19.evt",
+      "offset": 35869,
+      "source_sha256": "1aae74cc4a30d4923cfe0c4eccefeb06a85701ae4bb6ca2bbaa88bc887f4b0b1",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Recovered some luggage!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d19.evt",
+      "offset": 36076,
+      "source_sha256": "1aae74cc4a30d4923cfe0c4eccefeb06a85701ae4bb6ca2bbaa88bc887f4b0b1",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Recovered some luggage!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d20.evt",
+      "offset": 48596,
+      "source_sha256": "e4cc3bb9694ef389a4cb0b5f0a02d692f1632eeefd01a9ce6b87a8046b758f70",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Request completed!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d21.evt",
+      "offset": 27211,
+      "source_sha256": "e83871276b7b3823ee8906c9858bb3053309ec9829c4b4c74a630ab3bae15e07",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 8{11}{17}2The Man Turned into a Chiropteran{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d21.evt",
+      "offset": 28762,
+      "source_sha256": "e65cc0f0bda586ac87446d9edc5f7cf4995b8677135648d5831d54c14923bb1a",
+      "category": "party",
+      "target": "{1A}5Midori joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d21.evt",
+      "offset": 29341,
+      "source_sha256": "ce93e6633c6ab6768ef1919b8453ee99f414df753ba27de634c254a0ae38f2aa",
+      "category": "party",
+      "target": "{1A}5Kazuma joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d21.evt",
+      "offset": 31457,
+      "source_sha256": "4121ec96409c17255f675579ec8d708bb6c65e085a1f5049ad9ad93cb60e08ce",
+      "category": "party",
+      "target": "{1A}5Kazuma and Midori left the party.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d21.evt",
+      "offset": 32399,
+      "source_sha256": "20f7b342b926ed2dbe9f05384aeb7c05096dc4cfd996f7fd5b775da1d49d44e4",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Orphan Forest.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d21.evt",
+      "offset": 32791,
+      "source_sha256": "e4cc3bb9694ef389a4cb0b5f0a02d692f1632eeefd01a9ce6b87a8046b758f70",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Request completed!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d22.evt",
+      "offset": 53074,
+      "source_sha256": "913907114e8c1aea832a81d0b4944e80cd38b20554ccc70500846fd98676c49e",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 21{11}{17}2The Truth About the Tokonatsu Sisters{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d22.evt",
+      "offset": 59450,
+      "source_sha256": "e4cc3bb9694ef389a4cb0b5f0a02d692f1632eeefd01a9ce6b87a8046b758f70",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Request completed!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d23.evt",
+      "offset": 20731,
+      "source_sha256": "9f811d296e9425e948a8d69e5f28821c8fd87c0a15e137e37c4dd2dda7d8ad7a",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 28{11}{17}2The True Hero{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d23.evt",
+      "offset": 22474,
+      "source_sha256": "13ec44ec203fc2c90f8962d3463b18d4545455156e9191b20181f58219675657",
+      "category": "unlock",
+      "target": "{1A}6{01}1 can now form a unit with Louie's group.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d24.evt",
+      "offset": 40399,
+      "source_sha256": "7dcafca5e0b86931e092319a1a94c71d4d90966cb5ad0c02214ba147e17b0d66",
+      "category": "party",
+      "target": "{1A}5Sergeant Keroro, Sergeant Major Kururu, and Lance Corporal Dororo joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d24.evt",
+      "offset": 41953,
+      "source_sha256": "959fcdf6e4b741adb2acce6e7a29b7155bf2100d48eeab8d3b2f3b80be162830",
+      "category": "unlock",
+      "target": "{1A}6{01}1 can now form a unit with Orphen's group.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d24.evt",
+      "offset": 43213,
+      "source_sha256": "e4cc3bb9694ef389a4cb0b5f0a02d692f1632eeefd01a9ce6b87a8046b758f70",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Request completed!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d24.evt",
+      "offset": 44045,
+      "source_sha256": "e4cc3bb9694ef389a4cb0b5f0a02d692f1632eeefd01a9ce6b87a8046b758f70",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Request completed!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d25.evt",
+      "offset": 23005,
+      "source_sha256": "f9eb8818a64b7cb0c05d8f404653b25821426265ca73603df731267600b34413",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Abandoned Facility.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d25.evt",
+      "offset": 23497,
+      "source_sha256": "11a397ca6aff73eb95d61d6a548c8b066f55c275dd0b25b690797a4d7d6c4171",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 30{11}{17}2What Father Could Not Accomplish{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d26.evt",
+      "offset": 21492,
+      "source_sha256": "d917516c9fec4d68a372a2cd5f2cf958e767277dd4098372c8c71947bdc5f9c9",
+      "category": "party",
+      "target": "{1A}5Mikoto joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d26.evt",
+      "offset": 22305,
+      "source_sha256": "8dfb051a13976aae21b5fb29ad3363ab0aa01a9cb1689b4fc6e4b8cee0b31e1a",
+      "category": "unlock",
+      "target": "{1A}6{01}1 can now form a unit with Mai's group.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d27.evt",
+      "offset": 20373,
+      "source_sha256": "bb2a5193389716d24f2c73b9f762ea5b48cd2bb8d1ab1ae5386106f020272254",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 27{11}{17}2The Archmage's Anxiety{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d27.evt",
+      "offset": 22183,
+      "source_sha256": "9ad56c0dccd90e2e9291f6d10e35c6b412a97b5ea9ffdee06bbf52723a4ab61a",
+      "category": "unlock",
+      "target": "{1A}6{01}1 can now form a unit with Lina's group.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d28.evt",
+      "offset": 20267,
+      "source_sha256": "efd5fe7001f9a96fd7ebd9d2f0a1c80b845f2e2fa510fb98cd6019a02c54fe00",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 22{11}{17}2In Search of Kagameri Stone{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d28.evt",
+      "offset": 20931,
+      "source_sha256": "794ac9dd6242889bdbb71a71c201f1b67c8de233b93f856e46915463dd47c98c",
+      "category": "field_notice",
+      "target": "{1A}5{01}1's group mined Kagameri stone!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d28.evt",
+      "offset": 21471,
+      "source_sha256": "794ac9dd6242889bdbb71a71c201f1b67c8de233b93f856e46915463dd47c98c",
+      "category": "field_notice",
+      "target": "{1A}5{01}1's group mined Kagameri stone!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d29.evt",
+      "offset": 21022,
+      "source_sha256": "c3fbc9c8e9fd0b3ccf1ba4320519c5c39a153a2d7d547bafb774d309612cfbc5",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 23{11}{17}2The Archmage Appears{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d29.evt",
+      "offset": 21928,
+      "source_sha256": "066cf071250898552c5dd42580f1240664d65e1897586e2808a060c31f493ea1",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Dimensional Rift Observation Facility.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d30.evt",
+      "offset": 30455,
+      "source_sha256": "011f098a65cd26025abf67990f419ede49dacabb8ad2e53a1ba2bfd65a186f8c",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Point Delta-12.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d30.evt",
+      "offset": 31959,
+      "source_sha256": "19fe1e4d04666721e73f6ae12badac0dada09ff4382a1e38b829aab102724420",
+      "category": "party",
+      "target": "{1A}5Saya, Hagi, and Kazuma joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d30.evt",
+      "offset": 32031,
+      "source_sha256": "a2c50923c00527eb170b0eb3450c11cd82d026466a1b83707683af44a40f1618",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 12{11}{17}2Operation: Retake the Gate{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d30.evt",
+      "offset": 32988,
+      "source_sha256": "783152dcaba205e1831973ee3844a65f282f364596967348b792007487c419a9",
+      "category": "party",
+      "target": "{1A}5Private Second Class Tamama and Corporal Giroro joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d31.evt",
+      "offset": 17609,
+      "source_sha256": "ea1cf7103a03461d0a791026abdd5e22b8b7ea2be57b005255ae0f4df31bc07e",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Alter Fortress.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d31.evt",
+      "offset": 18116,
+      "source_sha256": "ea2f235de62bd2cbabde32b18d085966b39eb3297a09cf609a4cc73c77145eb5",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Cinq Fleches Company Facility.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d31.evt",
+      "offset": 18381,
+      "source_sha256": "9b6d44c146bc1aec15b6db39704f48e021821cd3ef4b1624987edd813091dbdd",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Point Delta-10.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d31.evt",
+      "offset": 18979,
+      "source_sha256": "e99c4cc90902587a40b2699410b6d22629fac5b76b7e7e63a415a2e5288c1543",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Abandoned Cinq Fleches Factory.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d90.evt",
+      "offset": 27946,
+      "source_sha256": "a52d682b7f40fbf0ac52428fa783e8eea99a11c8d99fc6ae36b548363c1edd73",
+      "category": "unlock",
+      "target": "{1A}5You can now travel to Alter Forest.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d90.evt",
+      "offset": 28627,
+      "source_sha256": "ce93e6633c6ab6768ef1919b8453ee99f414df753ba27de634c254a0ae38f2aa",
+      "category": "party",
+      "target": "{1A}5Kazuma joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d90.evt",
+      "offset": 28687,
+      "source_sha256": "c8f5994add28d9cbf8923cb05a6ecaaa97bb98fd5cc53f39cabb31583afaec7c",
+      "category": "episode",
+      "target": "{1A}2{17}2Episode 11{11}{17}2The Man Who Shouldn't Be Here{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d90.evt",
+      "offset": 31503,
+      "source_sha256": "30ed1ed497a89f843780af4ddc6a245c89bf27c5ece5927c648f473fbb65b9c4",
+      "category": "party",
+      "target": "{1A}5Hei joined the party!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d90.evt",
+      "offset": 32124,
+      "source_sha256": "453a823606f6134bbaa7e0035267430d16b7dec3ac9fc05f880962bd4a0fcdc7",
+      "category": "party",
+      "target": "{1A}5Kazuma left the party.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d90.evt",
+      "offset": 34356,
+      "source_sha256": "e4cc3bb9694ef389a4cb0b5f0a02d692f1632eeefd01a9ce6b87a8046b758f70",
+      "category": "field_notice",
+      "target": "{1A}5{17}2Request completed!{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d99.evt",
+      "offset": 25826,
+      "source_sha256": "4036af21c22ea11c0002c934c33d9eac4f4e35b94407a5078389414ed3a6d214",
+      "category": "field_notice",
+      "target": "{1A}2{17}2What should we do next?{11}{17}2Let us head back to the Forest of Unity and talk it over.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d99.evt",
+      "offset": 26004,
+      "source_sha256": "91f0783f4c85a8c00a8bd7c1be4ad7759af250957ff58b9ca6fdf64df021b913",
+      "category": "field_notice",
+      "target": "{1A}2{17}2We've dealt with all the trouble we know about.{11}{17}2Let's head back to S.I.R.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d99.evt",
+      "offset": 26145,
+      "source_sha256": "4036af21c22ea11c0002c934c33d9eac4f4e35b94407a5078389414ed3a6d214",
+      "category": "field_notice",
+      "target": "{1A}2{17}2What should we do next?{11}{17}2Let us head back to the Forest of Unity and talk it over.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d99.evt",
+      "offset": 26349,
+      "source_sha256": "91f0783f4c85a8c00a8bd7c1be4ad7759af250957ff58b9ca6fdf64df021b913",
+      "category": "field_notice",
+      "target": "{1A}2{17}2We've dealt with all the trouble we know about.{11}{17}2Let's head back to S.I.R.{12}{0E}"
+    },
+    {
+      "resource": "fld/event/d99.evt",
+      "offset": 26503,
+      "source_sha256": "e9e055645a94653a8adeb119657fc9b1eeb97e7b5164ddfae48afbece070e8bb",
+      "category": "unlock",
+      "target": "{1A}5New Party Menu features unlocked.{12}{0E}"
+    }
+  ],
+  "voice_names": {
+    "4c0060b3cbad3a29f0971705c41e6da233fa3c64e5e91749c3e608cc755e3223": "Keroro",
+    "d674915bc484af3cb01f524bef6724ff85e984c81c1b0d65f3dd2db50dc8a6c0": "Tamama",
+    "c3fa378b239c345be90cbcd0d8cb643f262f0f759d5369e6a195fd75e2b2f0ec": "Giroro",
+    "f4fe6dd1930dd857af6f579c246d8ff8b50aebaee4e2d158b4e0ec0df0bb0c63": "Kururu",
+    "75b23248e62e15a618d5f5067d0fa6f20dc9e0bdb2a37687c563a12358293dc1": "Dororo",
+    "8e53e63332a546618cd8bc79c8e6f1cbe3ab5d06711760cb92289654d9c49b33": "Mois",
+    "d5db0c8d2886f6cd74e3ce9b5b6b0bab3095ee4c59e53787c3171b46e5028198": "Viper",
+    "422f28312b9a495fb4172ba1ab50b925ebb85dce27acabb90c1bdd5183926fdf": "Garuru",
+    "059b662e1a92ec6c954fa58f72e347bb801099056a84f386897cff1212a09ef4": "Taruru",
+    "4c2ff9303617606ba302da5be4370ffd4c132d025783c1c55c6c8678fe46df93": "Zoruru",
+    "9ddb7c11333e64cc7fa4e469a636c0c249c59d83234f97e0745c02aa8c051ff1": "Kazuma",
+    "12d2586b34e1b4c313df5a1b11d8e10ab3eca7969e983890b9b06d8a99cb9c6d": "Ryuho",
+    "7545bd8c5987a6e93d404452c2907c888fb00868747ae3847464b9e48c77c4dd": "Cougar",
+    "65c2df2542f77b7900379472f78443a390e20d02e73b2d51678600f805bb6634": "Kanami",
+    "01cfa963e3e7081d80aa0e8086bb37f99afd2d53b38043137b18ccde92bd20db": "Banka",
+    "290028bbf7ede9fb77ebf1549b42f4b1190429caae15645f2ff48013c25926a5": "Chuka",
+    "6e88350c55ac0f488494cda050ad7411f60c31f02461e14382c3e41848286f6b": "Shoka",
+    "e10f32373e0484d436bfe6b63fa0d8824505139f7c178c49e818ad0ff7f7d224": "Asuka",
+    "f6b4a7483ce364209e37de3cbae33ebba9dbdc5be61c50480e05d056d8523b66": "Zigmarl",
+    "5a8978258028f6dd4a5669333635cd95311f5bf1225131d3c855927d35b6b913": "Kyoji Mujo",
+    "861519584f3019733e7e70f19a5a2b205dfeab6a2a54c8c48677cd615996c136": "Mai",
+    "fbb6fd2273d2b6a269bf617aa1f656163562599bf12f4153ee6228696bf30de9": "Natsuki",
+    "ec334dfb13542c3a074d933ad2387cd7c83fb1c26495558caf7bb91ded2f1f49": "Mikoto",
+    "e0209bf53de7fe3f56eafad74bfc3b6df32217ceb1dc4a0f8de94ab7593a0924": "Midori",
+    "5bce2440c85a0414d5ca5b9ef2d7a10a66a0521d4ca226187d2973350881249b": "Yukino",
+    "04944b7b169d125b9bbe759872ba9ec14de80c00a05259c53ac0868e4ccbe468": "Shizuru",
+    "5fbe5ee9f4ea316096cba6086c3f83e8ca5ff685a13ee3a6bf48a70a1f108f7b": "Nao",
+    "a235a12cbafe9e595e7c986ec2944dc929311dc965499659f7e25d46f442ae9c": "Miyu",
+    "dd06efa565142a1374455a34812b5839722127afef4859092039f17a13175e50": "Yomiko",
+    "2238acd0d96c51e672bbdac5a7c1d4bd80bb939c47774766f226cc06c88e9fd3": "Nancy",
+    "6101cfb5fc8bd48bff06e46778d7466f9b9a77ac6f199296e88328df1bbacbeb": "Drake",
+    "3d837ee7b403ac570ed4b90d05a927d16545c85aad67dccec260438625de8502": "Gennai Hiraga",
+    "71a2e0e1ac6e8e6a0f9c73a5c5b074ac5f159fda42458a25a246b834b89c48c0": "Genjo Sanzo",
+    "ed4d51d3aac481f7a31f10efc68b7f89d0a1bba79c35f720e791c648bf260a65": "Lina",
+    "cae32bea663680aafb03ef7800c86a6ca74b45ef218bca4480d4cbb612fdfb15": "Gourry",
+    "17a70712531c92acbbff5775605e8554f2e344e323ed3053187cbea1a58e2912": "Zelgadis",
+    "8e3cb81b9378644d1097ef19859b05212e10e7e9fa0a4ba304372572a5c8e05c": "Amelia",
+    "71e6227e40c2890ef5075f0fa3c1ba60b4ea924d431c9adc507bcb67adce5504": "Zuma",
+    "b5f576ca875249541455d166fd241ff1b690ddc0d49dcc10f18b1f0f46123f55": "Orphen",
+    "dbae0f530f0b7c87c88d3cff1628f12474f8ee5da89de59f117bc824762277a5": "Cleao",
+    "d2da2f531c44bf7737ad489c6cc9ef439d019d7c780d0e7c1b73b4bea3163f3d": "Majic",
+    "cb6a283880b21ebe0b2775c9d8ae040c58e22172d35d5cbcd5ca5ba1270a51ab": "Childman",
+    "8558759a50fe52b2fe9a6ce95f04503af4abafd70cd75409bc2513fa872b2a26": "Louie",
+    "9ffc8515312323e1fd247a2acb6ba30e79a75b2cb90c1ef537beac720ea296a8": "Merrill",
+    "f1b42f305ffd9dbcba16064511474f220f33dc1045c296de7fbd49336cf5fff7": "Genie",
+    "9a60750490736ce08728ed6423386946ad9207c0a7c3683a2d5aa944f62ae9fb": "Melissa",
+    "d9869af4bdd5dcb6af8cf15b6483c1f758f91efb5aa215842c86b990836bdb95": "Leonard",
+    "223f202809273829e34ad92738cc2eebd0bbf14894f98a66a4dd456c2e43df2b": "Isabel",
+    "f4d3cdaf5e2d1530699537e987d71428ba78bd8128ad626b721436fb158ff84d": "Lily",
+    "a248e7548372d4173ed4592f15211d7bbd36a5a1464a4ef3220610a00aa8d375": "Jakinson",
+    "168fde6d1611cd1627952c85a2151912c58a3a80b33577cd6275038ab8ed9750": "Saya",
+    "40f56815fe64e283498d0204b79244fb7e4941ac436c6f4e69d666fb3031a4a9": "Hagi",
+    "a7da8b3be34469ac633720211764c5cd2ee3d27b11abbb12ad29ac9fa4db12bc": "Amshel",
+    "8e185bef563c45d567a7f6cf105246e8ae19e9e50adbed3734e0a9eb0a790c21": "Carl",
+    "ef806e2975e31614d88b678abd56a29c554a51d45c5491e9426e7fb0b090f5ab": "Hei",
+    "7d55710e2893ebbd74c900e222abc06806cc140e0800b6eb1c00f27e7ccbec25": "Suou",
+    "5eb4e7dc3a8ecb6b4b39b9662387f23cb357c24a4009b30ffc082f4be9360848": "November 11",
+    "bcbd1905f0cb6d57cb7de03a8aa81369c5110c9036ff43d788ff216535d878e3": "Genma Shizume",
+    "a106cdef9ab9762d4d4ad62eb2e3ddc44426b417ccdedb251fa6b75575f5ab78": "July",
+    "21da6ac33b6c0049cda1f648dd91ac71abd92ec90c763c3e6895abe129bd0bb4": "{02}0001",
+    "8f7c50a093ac2143f43165a4c2ef5bd9dd2e5d90357d0218015260acbdeb152b": "{02}0005",
+    "13ed293d286e6ff2d28a384ae62cb2d101fe651093c958c32a7c0b42c035c74e": "Princess Serish",
+    "9e99bee7f9cf5f03bea60d733e31001e761835e42de952c13e4d2bb097f82430": "Michie Sawada",
+    "b0949a7ba563a2e3e0ca741aa91ce27270402e7bfe31313546340a9daa31148e": "Arvin",
+    "d63f5c491bad2d68cfd678ca5153444676ef3858762e037ed57663a2a2ec9ab1": "Red",
+    "b93fc79818dac35187e9750dbf967693453771e7443e686dd1ef3743f4d02365": "Aptrio"
+  },
+  "shop": {
+    "0x94974": "Voice",
+    "0x954e0": "Not enough gold.{0E}",
+    "0x954e4": "Buy how many?{0E}",
+    "0x954e8": "Confirm purchase?{0E}",
+    "0x954ec": "Purchased.{0E}",
+    "0x954f0": "You have nothing to sell.{0E}",
+    "0x954f4": "Sell how many?{0E}",
+    "0x954f8": "Confirm sale?{0E}",
+    "0x954fc": "Sold.{0E}"
+  },
+  "schema_version": 1
+}

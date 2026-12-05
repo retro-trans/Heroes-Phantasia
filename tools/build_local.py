@@ -270,6 +270,8 @@ def main():
     parser.add_argument('--executable-report', type=pathlib.Path, help='Verified metadata from the executable preparation tool')
     parser.add_argument('--dialogue-report', type=pathlib.Path, help='Verified rebuilt dialogue resource metadata')
     parser.add_argument('--translation-archive-report', type=pathlib.Path, help='Verified metadata for the indexed dialogue archive')
+    parser.add_argument('--layout-exceptions', type=pathlib.Path,
+                        help='Reviewed guard input for a changed dialogue geometry contract')
     parser.add_argument('--prologue-movie', type=pathlib.Path, help='Reviewed standalone English HPMOVE03.PMF')
     parser.add_argument('--prologue-proof', type=pathlib.Path, help='Standalone movie write/readback proof')
     parser.add_argument('--prologue-proof-sha256', help='Expected reviewed standalone proof SHA256')
@@ -426,9 +428,11 @@ def main():
     # From .54 onward a local build cannot bypass the installed-corpus check
     # by omitting a preparation report. Recalculate against the actual inputs.
     dialogue_layout_guard = None
+    layout_exceptions = args.layout_exceptions or base.get('dialogue_layout_exception_path')
     if tuple(map(int, version.split('.'))) >= (0, 1, 54):
         from dialogue_layout_guard import enforce
-        dialogue_layout_guard = enforce(cpk, executable)
+        options = {'exception_path': layout_exceptions} if layout_exceptions else {}
+        dialogue_layout_guard = enforce(cpk, executable, **options)
     if sha(ISO) != ISO_SHA:
         raise ValueError('Original ISO changed')
     # Plan using an existing source-sized placeholder, then substitute the
@@ -463,6 +467,8 @@ def main():
         info['notice_allocation_guard'] = notice_allocation_guard
     if dialogue_layout_guard is not None:
         info['dialogue_layout_guard'] = dialogue_layout_guard
+        if layout_exceptions:
+            info['dialogue_layout_exception_path'] = str(layout_exceptions)
     # Every build starts from the original ISO, so inherited movie installation
     # does not carry over unless explicitly supplied and verified again.
     info.pop('prologue_movie_translation_coverage',None)

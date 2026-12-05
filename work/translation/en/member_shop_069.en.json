@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "shop_choices": ["Yes", "No"],
+  "member_labels": {
+    "0x947a4": "Swap Char.",
+    "0x947b8": "Main",
+    "0x947bc": "Sub",
+    "0x94a00": "Expand",
+    "0x94a04": "Collapse",
+    "0x94a30": "Party Order",
+    "0x94ac0": "Expand Unit",
+    "0x94ac4": "Collapse Unit",
+    "0x94ac8": "Select Position",
+    "0x94acc": "Change Character"
+  },
+  "member_prompts": {
+    "0x9547c": "{1A}1{17}2Change Starting Members{11}{17}2{11}{17}2{16}08Caution{16}04{11}{17}2{16}08This disbands the current units.{16}04{0E}",
+    "0x95504": "{16}08Notice{16}04{0E}",
+    "0x95508": "{16}08This action{16}04{0E}",
+    "0x9550c": "{16}08will disband your units.{16}04{0E}"
+  }
+}

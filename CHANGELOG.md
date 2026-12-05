@@ -1,5 +1,37 @@
 # Changelog
 
+## 0.1.69 - 2026-12-06 (Shop and Member controls)
+
+- Restores visible Yes and No choices in the Shop's purchase and sale dialogs.
+- Translates the Member screen's position, character and unit controls, including the Collapse Unit state, related formation controls, and the warnings about disbanding units.
+- Keeps the existing aligned PSP executable footprint.
+- Packages the original-disc patch and an upgrade from the published v0.1.64 ISO for the authorized public release.
+
+## 0.1.68 - 2026-12-05 (Field notices and Shop)
+
+- Localizes 148 field notices across both routes, including all 30 episode banners, 37 party changes, 35 unlocks, and 46 other quest and system notices.
+- Translates the Shop's Voice category and all eight buy/sell prompts, and supplies English character names for all 617 Voice Data entries.
+- Resolves longer English notice text before the game allocates its display rows. The patch keeps the same aligned PSP module footprint as 0.1.67.
+
+## 0.1.67 - 2026-12-05 (Skill subtitles)
+
+- Added timed English subtitles for 86 voiced skill cues across 185 battle action files, including enemy skills and longer spell incantations.
+- Subtitles use the battle's native text renderer and the original skill voice trigger. Captions clear when their action ends.
+- Loads the subtitle catalog on the first voiced skill of each battle and frees it at battle exit.
+
+## 0.1.66 - 2026-12-05 (Speech-bubble overflow)
+
+- Reflows Ryudock's explanation of the dimensional rifts in both protagonist routes. Keeps the player's name substitution and the authored tail endpoint.
+- Reviews the installed dialogue corpus using whole-exchange width, the full supported name lengths and intermediate positions between authored keys.
+- Repairs inherited overflows and includes battle dialogue with trailing resource padding in the fit audit. Removes the inherited exception list from the new build.
+
+## 0.1.65 - 2026-12-04 (Brave, Equip, Spirit and Serish playtest fixes)
+
+- Redraws the Brave and Equip stat labels and tabs with antialiased lettering in both resident atlases.
+- Translates the Equip display control as “View” and gives the Spirit descriptions a white text palette. Reflows the Robbers' Killer effect to fit the panel.
+- Fits Serish's field farewell in a wider tailless bubble, including custom player names. Removes the stray hash and fixes name spacing and punctuation in both versions of the question about Hideo.
+- Builds a local test ISO with a matching title stamp. See `docs/PLAYTEST_065.md` for the installed checks and playback scope.
+
 ## 0.1.64 - 2026-12-02 (Brave, Equip and Episode 2 playtest fixes)
 
 - Restores white alpha masks for the Normal, Special and Accessory tabs in both resident atlases, so selected labels can be tinted without an opaque outline.

@@ -1,0 +1,1142 @@
+{
+  "schema_version": 1,
+  "language": "en",
+  "rows": [
+    {
+      "id": "bubble_066_r02901_3",
+      "file": "btl/res/r02901.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Banka{0E}I won't let you lay a{11}finger on my master!{12}{0E}　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r02903_3",
+      "file": "btl/res/r02903.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Shoka{0E}Mocking Kik-kun is a serious offense, you know?{12}{0E}　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r02905_6",
+      "file": "btl/res/r02905.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Ryuho{0E}Get off this land... Get out of{11}my sight right now, Kazuma!!{12}{0E}　　　　　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r02906_3",
+      "file": "btl/res/r02906.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Asuka{0E}There are things I won't{11}compromise on! And{12}{10}sometimes, fighting is the{11}only way to protect them!!{12}{0E}　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r02906_4",
+      "file": "btl/res/r02906.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Asuka{0E}My Eternity Eight can move{11}anywhere, change form at will,{11}and is absolutely invincible!{12}{0E}　　　　　　　　　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r02907_4",
+      "file": "btl/res/r02907.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Zigmarl{0E}My ability combines{11}the Harmonic type and{12}{10}the Independent type.{11}This is my power!{12}{0E}　　　　　　　　　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r02909_3",
+      "file": "btl/res/r02909.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mujo{0E}Such... Such stupidity{11}makes me sick.{12}{0E}　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r02911_4",
+      "file": "btl/res/r02911.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Cougar{0E}What you lack! It is! Passion,{11}ideas, ideals, brains, refinement,{12}{10}elegance, diligence! And above{11}all else, you lack speed!{12}{0E}　　　　　　　　　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r03905_4",
+      "file": "btl/res/r03905.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mikoto{0E}This... is the power my{11}older brother gave me!{12}{0E}　　　　　　　　　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r04901_3",
+      "file": "btl/res/r04901.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Sanzo{0E}The same trick won't{11}work again and again!{12}{0E}　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r04901_4",
+      "file": "btl/res/r04901.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Sanzo{0E}I have mastered{11}Buddhist teachings.{11}That trick will not{12}{10}work on me! Pass{11}peacefully into{11}enlightenment!{12}{0E}　　　　　　　　　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r05004_14",
+      "file": "btl/res/r05004.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Amelia{0E}A courageous retreat{12}{10}is also a just decision!{12}{0E}　　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r07903_4",
+      "file": "btl/res/r07903.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Jakinson{0E}Remember, youthful{11}recklessness is harmful{11}if taken too far.{12}{0E}　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r09900_3",
+      "file": "btl/res/r09900.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}November 11{0E}Good grief. Thanks to your{11}resistance, I've had to use{11}my ability quite a lot.{12}{0E}　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r09900_4",
+      "file": "btl/res/r09900.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}November 11{0E}Smoking as my{11}remuneration...{11}Contractors are{11}troublesome creatures.{12}{0E}　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r09900_5",
+      "file": "btl/res/r09900.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}November 11{0E}Now, decide for yourself{11}what you're going to do{11}next. Rationally, as a{11}Contractor should.{12}{0E}　　　　　　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r09901_5",
+      "file": "btl/res/r09901.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Shizume{0E}Now, come here. I'll give you{11}loving attention until hair starts{11}growing on your thighs, Lovely.{12}{0E}　　　　　　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r10900_4",
+      "file": "btl/res/r10900.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Arvin{0E}Human power cannot{11}defeat me, now that I have{12}{10}a magical beast's power!{12}{0E}　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r10902_6",
+      "file": "btl/res/r10902.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Red{0E}A mere woman daring to raise a{11}blade against the Magic Knights'{11}commander is unforgivable!!{12}{0E}　　　　　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r10903_3",
+      "file": "btl/res/r10903.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Aptrio{0E}To think you lost to a woman{11}with her bare hands... Apologize{12}{10}to your ancestors and weep{11}forever in the lowest seat.{12}{0E}　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r10903_4",
+      "file": "btl/res/r10903.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Aptrio{0E}I've abandoned the{11}Moddleaf name...{11}But their arts are{11}still what I rely on.{12}{0E}　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_r10903_6",
+      "file": "btl/res/r10903.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Aptrio{0E}Your father's thrusts were much{11}fiercer... So you're nothing but{11}a ganmou after all...{12}{0E}　　　　　　",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_s101010_1",
+      "file": "btl/skit/s101010.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Sgt. Keroro{0E}A-are these monsters{11}going to attack us!?{12}{0E}",
+      "status": "translated",
+      "notes": "Normalizes English spacing or spells out the spoken reference to a star."
+    },
+    {
+      "id": "bubble_066_s101011_1",
+      "file": "btl/skit/s101011.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Sgt. Keroro{0E}A-are these monsters{11}going to attack us!?{12}{0E}",
+      "status": "translated",
+      "notes": "Normalizes English spacing or spells out the spoken reference to a star."
+    },
+    {
+      "id": "bubble_066_s999940_9",
+      "file": "btl/skit/s999940.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Asuka{0E}My Eternity Eight{11}moves freely and changes at will.{11}It's utterly invincible!{12}{0E}",
+      "status": "translated",
+      "notes": "Normalizes English spacing or spells out the spoken reference to a star."
+    },
+    {
+      "id": "bubble_066_s999941_9",
+      "file": "btl/skit/s999941.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Asuka{0E}My Eternity Eight{11}moves freely and changes at will.{11}It's utterly invincible!{12}{0E}",
+      "status": "translated",
+      "notes": "Normalizes English spacing or spells out the spoken reference to a star."
+    },
+    {
+      "id": "bubble_066_f509180_0",
+      "file": "fld/talk/f509180.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Princess Serish{0E}{01}1...{12}{10}Please be very{11}careful not to push{11}yourself too hard.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_f509180_3",
+      "file": "fld/talk/f509180.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Princess Serish{0E}{01}1...{11}If you feel you're in{12}{10}danger, please turn{11}back at any time.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_f509181_1",
+      "file": "fld/talk/f509181.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Ryudock{0E}{01}1,{11}I look forward to{11}the results.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_f509181_2",
+      "file": "fld/talk/f509181.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Ryudock{0E}{01}1,{11}Arvin must see you{11}all as a threat.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p101030_6",
+      "file": "phase/bin/p101030.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}{01}1{0E}Do you think the whole point of{11}this job is to dump the trouble{11}on us if things go wrong?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p101031_6",
+      "file": "phase/bin/p101031.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}{01}1{0E}Do you think they hired us so{11}they can dump all the trouble{11}on us if things go wrong?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p101120_20",
+      "file": "phase/bin/p101120.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Ryudock{0E}{01}1,{12}{10}please come with us{12}{10}to see the princess.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p101121_20",
+      "file": "phase/bin/p101121.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Ryudock{0E}{01}1,{12}{10}please come with us{12}{10}to see the princess.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p102010_7",
+      "file": "phase/bin/p102010.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Gourry{0E}{01}1,{11}are you feeling{12}{10}all right?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p102010_15",
+      "file": "phase/bin/p102010.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Gourry{0E}But hey, after we jumped{11}into that dimensional rift{11}and came back to this world,{12}{10}why did you keep doing that{11}teleportation thing over and{11}over?{12}{10}On the way there, you only{11}did it once from that hunting{11}cabin, didn't you?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p102011_7",
+      "file": "phase/bin/p102011.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Gourry{0E}{01}1, are{12}{10}you feeling all right?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p102011_15",
+      "file": "phase/bin/p102011.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Gourry{0E}But hey, after we jumped into that{11}dimensional rift and came back to this world,{12}{10}why did you keep doing that teleportation{11}thing over and over?{12}{10}On the way there, you only did it once from{11}that hunting cabin, didn't you?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p102060_13",
+      "file": "phase/bin/p102060.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mitch{0E}Well, of course! This{11}is {01}1{12}{10}we're talking about!{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p103030_11",
+      "file": "phase/bin/p103030.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Louie{0E}{01}1,{12}{10}don't you have any way{12}{10}to contact your world?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p103031_11",
+      "file": "phase/bin/p103031.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Louie{0E}{01}1,{12}{10}don't you have any way{12}{10}to contact your world?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p103070_44",
+      "file": "phase/bin/p103070.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Ryudock{0E}Of course, I've heard Hideo{11}was only at your current{12}{10}level, {01}1,{11}when he started, too...{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p103071_44",
+      "file": "phase/bin/p103071.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Ryudock{0E}Of course, I've heard Hideo{11}was only at your current{12}{10}level, {01}1,{11}when he started, too...{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p103110_57",
+      "file": "phase/bin/p103110.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Ryudock{0E}We have a rough count of{11}the dimensional rifts{12}{10}and know where they are.{12}{10}{01}1, we{11}crossed a rift to your{12}{10}world just yesterday.{12}{0E}",
+      "status": "translated",
+      "notes": "Ryudock estimates the number and whereabouts of the rifts and says the party crossed one to the protagonist’s world yesterday."
+    },
+    {
+      "id": "bubble_066_p103111_57",
+      "file": "phase/bin/p103111.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Ryudock{0E}We have a rough count of{11}the dimensional rifts{12}{10}and know where they are.{12}{10}{01}1, we{11}crossed a rift to your{12}{10}world just yesterday.{12}{0E}",
+      "status": "translated",
+      "notes": "Ryudock estimates the number and whereabouts of the rifts and says the party crossed one to the protagonist’s world yesterday."
+    },
+    {
+      "id": "bubble_066_p104070_26",
+      "file": "phase/bin/p104070.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Orphen{0E}Are you {01}1?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p104071_26",
+      "file": "phase/bin/p104071.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Orphen{0E}Are you {01}1?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p104100_6",
+      "file": "phase/bin/p104100.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Lance Corporal Zoruru{0E}To stop Arvin's{11}ambitions, they{12}{10}deliberately joined the{11}opposing side.{12}{10}Should I call that{11}foolishly honest, or{12}{10}praise Zeroro for being{11}true to himself...?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p104101_6",
+      "file": "phase/bin/p104101.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Lance Corporal Zoruru{0E}To stop Arvin's{11}ambitions, they{12}{10}deliberately joined the{11}opposing side.{12}{10}Should I call that{11}foolishly honest, or{12}{10}praise Zeroro for being{11}true to himself...?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p105030_31",
+      "file": "phase/bin/p105030.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Ryudock{0E}No... I'm starting to{11}think you can{11}definitely win.{12}{10}If we go through the{11}Royal Labyrinth, we{11}can enter the{12}{10}castle more easily{11}than through the{11}front...{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p105031_31",
+      "file": "phase/bin/p105031.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Ryudock{0E}No... I'm starting to{11}think you can{11}definitely win.{12}{10}If we go through the{11}Royal Labyrinth, we{11}can enter the{12}{10}castle more easily{11}than through the{11}front...{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p207050_65",
+      "file": "phase/bin/p207050.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}{01}1{0E}I feel like these{11}schoolgirls{12}{10}keep running{11}circles around{12}{10}me.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p208010_33",
+      "file": "phase/bin/p208010.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mitch{0E}{01}1, what{11}happened to the data{12}{10}you collected from HOLD{11}headquarters?{12}{10}If we're going to the{11}Lost Ground, I think we{12}{10}should know what the{11}analysis turned up.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p208011_33",
+      "file": "phase/bin/p208011.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mitch{0E}{01}1, what{11}happened to the data{12}{10}you collected from HOLD{11}headquarters?{12}{10}If we're going to the{11}Lost Ground, I think we{12}{10}should know what the{11}analysis turned up.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p208041_5",
+      "file": "phase/bin/p208041.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}{01}1{0E}N-no!! I'm{11}{01}0{01}1.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p208060_5",
+      "file": "phase/bin/p208060.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Kigetsuki{0E}Y-you're {01}0{11}{01}1!{12}{0E}",
+      "status": "translated",
+      "notes": "Separates the two saved name components so they can wrap at a word boundary."
+    },
+    {
+      "id": "bubble_066_p208061_5",
+      "file": "phase/bin/p208061.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Kigetsuki{0E}Y-you're {01}0{11}{01}1!{12}{0E}",
+      "status": "translated",
+      "notes": "Separates the two saved name components so they can wrap at a word boundary."
+    },
+    {
+      "id": "bubble_066_p208080_27",
+      "file": "phase/bin/p208080.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Ryuho{0E}And you,{12}{10}{01}0{01}1.{12}{10}I'd heard you'd returned to{12}{10}the Mainland, but...{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p208080_29",
+      "file": "phase/bin/p208080.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Midori{0E}It sounds like you and{11}Kazuma have some history.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p208080_31",
+      "file": "phase/bin/p208080.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Kazuma{0E}Woman!{11}{01}1!{11}Stay out of this!{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p208081_28",
+      "file": "phase/bin/p208081.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Ryuho{0E}And you,{12}{10}{01}0{01}1.{12}{10}I'd heard you'd returned to{12}{10}the Mainland, but...{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p208081_30",
+      "file": "phase/bin/p208081.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Midori{0E}It sounds like you and{11}Kazuma have some history.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p208081_32",
+      "file": "phase/bin/p208081.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Kazuma{0E}Woman!{11}{01}1!{11}Stay out of this!{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p208090_0",
+      "file": "phase/bin/p208090.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Ryuho{0E}Tch... You{11}weren't serious{12}{10}last time, were{11}you?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p208091_0",
+      "file": "phase/bin/p208091.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Ryuho{0E}Tch... You{11}weren't serious{12}{10}last time, were{11}you?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p209070_28",
+      "file": "phase/bin/p209070.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}{01}1{0E}I'm with an investigation{12}{10}firm. My name is{12}{10}{01}0{01}1.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p209071_28",
+      "file": "phase/bin/p209071.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}{01}1{0E}I'm with an investigation{12}{10}firm. My name is{12}{10}{01}0{01}1.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p211010_48",
+      "file": "phase/bin/p211010.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}{01}1{0E}Hey, who do you think I{12}{10}am? I'm{12}{10}{01}2!{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p211020_24",
+      "file": "phase/bin/p211020.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Kazuma{0E}Listen, Kimishima.{11}Do you get it?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p211020_41",
+      "file": "phase/bin/p211020.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Director Sawada{0E}MI6 contacted me. It's{11}about {01}1's{12}{10}assignment...{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p211020_46",
+      "file": "phase/bin/p211020.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mitch{0E}B-but {01}1 is{11}in the Lost Ground now!{12}{10}And mobile phones and email{11}don't work in that area...{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p211021_24",
+      "file": "phase/bin/p211021.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Kazuma{0E}Listen, Kimishima.{11}Do you get it?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p211021_41",
+      "file": "phase/bin/p211021.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Director Sawada{0E}MI6 contacted me. It's{11}about {01}1's{12}{10}assignment...{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p211021_46",
+      "file": "phase/bin/p211021.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mitch{0E}B-but {01}1 is{11}in the Lost Ground now!{12}{10}And mobile phones and email{11}don't work in that area...{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p211060_12",
+      "file": "phase/bin/p211060.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Kimishima{0E}Good for you,{11}{01}1.{11}Looks like the job's{11}done, just like that.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p211061_12",
+      "file": "phase/bin/p211061.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Kimishima{0E}Good for you,{11}{01}1.{11}Looks like the job's{11}done, just like that.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p212020_18",
+      "file": "phase/bin/p212020.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Lewis{0E}You're{12}{10}{01}2,{12}{10}and you didn't know?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p212020_38",
+      "file": "phase/bin/p212020.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mao{0E}What's wrong,{11}{01}1?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p212021_18",
+      "file": "phase/bin/p212021.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Lewis{0E}You're{12}{10}{01}2,{12}{10}and you didn't know?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p212021_38",
+      "file": "phase/bin/p212021.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mao{0E}What's wrong,{11}{01}1?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p212040_43",
+      "file": "phase/bin/p212040.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}{01}1{0E}A-anyway, Giroro and{11}the others are our{11}allies, working toward{11}the same objective.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p313030_41",
+      "file": "phase/bin/p313030.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mikoto{0E}Michie, do you also want{11}to see {01}1{11}as soon as possible?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p313031_41",
+      "file": "phase/bin/p313031.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mikoto{0E}Michie, do you also want{11}to see {01}1{11}as soon as possible?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p313090_10",
+      "file": "phase/bin/p313090.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Midori{0E}Don't tell me you're in{11}HOLY and you don't{11}know?{12}{10}HOLY was researching{11}how to turn Alter users{11}into Chiropterans.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p313090_16",
+      "file": "phase/bin/p313090.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Yomiko{0E}It looks as though you{11}have some idea what{11}we're talking about.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p313090_19",
+      "file": "phase/bin/p313090.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}{01}1{0E}Mr. Cougar,{11}could you please{12}{10}let us go?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p313091_10",
+      "file": "phase/bin/p313091.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Midori{0E}Don't tell me you're in{11}HOLY and you don't{11}know?{12}{10}HOLY was researching{11}how to turn Alter users{11}into Chiropterans.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p313091_16",
+      "file": "phase/bin/p313091.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Yomiko{0E}It looks as though you{11}have some idea what{11}we're talking about.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p313091_19",
+      "file": "phase/bin/p313091.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}{01}1{0E}Mr. Cougar, could you please let us go?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p313100_41",
+      "file": "phase/bin/p313100.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mitch{0E}{01}1, have{12}{10}you thought of an excuse{12}{10}for the director?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p313101_41",
+      "file": "phase/bin/p313101.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mitch{0E}{01}1, have{11}you thought of an excuse{12}{10}for the director?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p315010_17",
+      "file": "phase/bin/p315010.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Joker{0E}They're all people{11}{01}0{01}1{11}has been involved with up{11}to now.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p315010_19",
+      "file": "phase/bin/p315010.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Joker{0E}{01}0{01}1...{11}We believe his very existence{12}{10}is the root cause of the{11}situation we're in.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p315010_50",
+      "file": "phase/bin/p315010.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Suou{0E}We're almost out of{11}tea leaves, so may I go{11}and buy some more?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p315011_17",
+      "file": "phase/bin/p315011.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Joker{0E}They're all people{11}{01}0{01}1{11}has been involved with up{11}to now.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p315011_19",
+      "file": "phase/bin/p315011.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Joker{0E}{01}0{01}1...{11}We believe her very existence{12}{10}is the root cause of the{11}situation we're in.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p315011_50",
+      "file": "phase/bin/p315011.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Suou{0E}We're almost out of{11}tea leaves, so may I go{11}and buy some more?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p315020_41",
+      "file": "phase/bin/p315020.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Yomiko{0E}If we're discovered,{11}we'll just have to fight{11}from that point on.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p315021_41",
+      "file": "phase/bin/p315021.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Yomiko{0E}If we're discovered,{11}we'll just have to fight{11}from that point on.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p315061_51",
+      "file": "phase/bin/p315061.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Sergeant Major Kururu{0E}Kuh kuh kuh kuh! I can't{11}wait to see what's there.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p315080_12",
+      "file": "phase/bin/p315080.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Gourry{0E}It seems he came from{11}{01}1's world{12}{10}and crossed over here.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p315081_12",
+      "file": "phase/bin/p315081.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Gourry{0E}It seems he came from{11}{01}1's world{12}{10}and crossed over here.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p316020_29",
+      "file": "phase/bin/p316020.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Lina{0E}Well, you're a frog with a star{11}on you, aren't you?{12}{0E}",
+      "status": "translated",
+      "notes": "Normalizes English spacing or spells out the spoken reference to a star."
+    },
+    {
+      "id": "bubble_066_p316021_29",
+      "file": "phase/bin/p316021.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Lina{0E}Well, you're a frog with a star{11}on you, aren't you?{12}{0E}",
+      "status": "translated",
+      "notes": "Normalizes English spacing or spells out the spoken reference to a star."
+    },
+    {
+      "id": "bubble_066_p316050_23",
+      "file": "phase/bin/p316050.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Kazuma{0E}Hey,{11}{01}1!{12}{10}What the hell is{11}going on here!?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p316051_23",
+      "file": "phase/bin/p316051.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Kazuma{0E}Hey,{11}{01}1!{12}{10}What the hell is{11}going on here!?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p316060_10",
+      "file": "phase/bin/p316060.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Amelia{0E}It's the demon beast{11}we just defeated back{11}in our own world!{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p316061_10",
+      "file": "phase/bin/p316061.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Amelia{0E}It's the demon beast{11}we just defeated back{11}in our own world!{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p316090_53",
+      "file": "phase/bin/p316090.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Sergeant Keroro{0E}Louie, Cleao, and{12}{10}{01}1.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p316091_53",
+      "file": "phase/bin/p316091.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Sergeant Keroro{0E}Louie, Cleao, and{12}{10}{01}1.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p316110_38",
+      "file": "phase/bin/p316110.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Kai{0E}David also told me{11}about a location that{11}seems to be an I-Jin{12}{10}Army base.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p316111_38",
+      "file": "phase/bin/p316111.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Kai{0E}David also told me{11}about a location that{11}seems to be an I-Jin{12}{10}Army base.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p318050_14",
+      "file": "phase/bin/p318050.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Kazuma{0E}I see. In other words,{11}you're somebody's{12}{10}pet dog.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p318051_14",
+      "file": "phase/bin/p318051.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Kazuma{0E}I see. In other words,{11}you're somebody's{12}{10}pet dog.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p319050_26",
+      "file": "phase/bin/p319050.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Midori{0E}Giving Chiropterans{11}a strong fighting{11}spirit and ferocity...{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p319051_26",
+      "file": "phase/bin/p319051.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Midori{0E}Giving Chiropterans{11}a strong fighting{11}spirit and ferocity...{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p322050_111",
+      "file": "phase/bin/p322050.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Sergeant Keroro{0E}Grrrr! One day,{12}{10}{01}1,{12}{10}I'll prove you wrong!{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p322051_111",
+      "file": "phase/bin/p322051.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Sergeant Keroro{0E}Grrrr! One day,{12}{10}{01}1,{12}{10}I'll prove you wrong!{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p323050_6",
+      "file": "phase/bin/p323050.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Ryuho{0E}Mujo was one of the{11}names among the powers{11}the Ryu family crushed{12}{10}and absorbed.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p323051_6",
+      "file": "phase/bin/p323051.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Ryuho{0E}Mujo was one of the{11}names among the powers{11}the Ryu family crushed{12}{10}and absorbed.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p326080_3",
+      "file": "phase/bin/p326080.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Amelia{0E}Yes, it is. Sinister hatred{11}and resentment are{11}swirling all around us.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p326081_3",
+      "file": "phase/bin/p326081.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Amelia{0E}Yes, it is. Sinister hatred{11}and resentment are{11}swirling all around us.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p326090_18",
+      "file": "phase/bin/p326090.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mai{0E}If we defeat the{11}student council{11}president,{11}Natsuki will...{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p326091_18",
+      "file": "phase/bin/p326091.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mai{0E}If we defeat the{11}student council{11}president,{11}Natsuki will...{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p327020_7",
+      "file": "phase/bin/p327020.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Recruit Tororo{0E}A heart? I don't think it has anything like that.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p327021_7",
+      "file": "phase/bin/p327021.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Recruit Tororo{0E}A heart? I don't think it has anything like that.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p327030_21",
+      "file": "phase/bin/p327030.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Yomiko{0E}We need to gather{11}the facts properly{11}and analyze them{11}before we act.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p327030_24",
+      "file": "phase/bin/p327030.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mikoto{0E}Somehow, Yomiko seems more{11}like a teacher than Midori does.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p327031_21",
+      "file": "phase/bin/p327031.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Yomiko{0E}We need to gather{11}the facts properly{11}and analyze them{11}before we act.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p327031_24",
+      "file": "phase/bin/p327031.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mikoto{0E}Somehow, Yomiko seems more{11}like a teacher than Midori does.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p330010_0",
+      "file": "phase/bin/p330010.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Princess Serish{0E}{01}1... I hear{11}you defeated someone who was{12}{10}aiding Arvin in your world.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p330010_88",
+      "file": "phase/bin/p330010.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Princess Serish{0E}{01}1... Please,{12}{10}whatever it takes, save my{12}{10}people... Save Adloaz!!{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p330011_0",
+      "file": "phase/bin/p330011.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Princess Serish{0E}{01}1... I hear{11}you defeated someone who was{12}{10}aiding Arvin in your world.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p330011_88",
+      "file": "phase/bin/p330011.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Princess Serish{0E}{01}1... Please,{12}{10}whatever it takes, save my{12}{10}people... Save Adloaz!!{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p330110_31",
+      "file": "phase/bin/p330110.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}{01}1{0E}He talked about a{11}mission to save ten{11}thousand people...{12}{10}But he caused it in{11}the first place.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p330150_36",
+      "file": "phase/bin/p330150.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mikoto{0E}You were saved from{11}that last Great Wave{0F}2taiha{0F}{12}{10}by {01}1{11}and the others too!{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p330151_36",
+      "file": "phase/bin/p330151.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Mikoto{0E}You were saved from{11}that last Great Wave{0F}2taiha{0F}{12}{10}by {01}1{11}and the others too!{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p330180_42",
+      "file": "phase/bin/p330180.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Lina{0E}Why? For {01}1{11}now, chiropterans should{12}{10}be easy, right?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p330180_50",
+      "file": "phase/bin/p330180.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Sgt. Keroro{0E}{01}1, you're{12}{10}very decisive, sir.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p330181_42",
+      "file": "phase/bin/p330181.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Lina{0E}Why? For {01}1{11}now, chiropterans should{12}{10}be easy, right?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p330181_50",
+      "file": "phase/bin/p330181.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}Sgt. Keroro{0E}{01}1, you're{12}{10}very decisive, sir.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    },
+    {
+      "id": "bubble_066_p331090_13",
+      "file": "phase/bin/p331090.bin",
+      "category": "speech_bubble_layout",
+      "target": "{1C}November 11{0E}Unfortunately, your{11}attack won't reach me{11}from this distance.{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves wording and runtime substitutions through reflow."
+    }
+  ]
+}

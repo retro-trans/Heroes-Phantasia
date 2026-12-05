@@ -25,7 +25,7 @@ def words(plain,widths):
 
 def advance(ts,widths): return sum(widths[t.code] for t in ts if t.kind=='latin' and not t.ruby)
 
-def wrap_page(page,cap,maxlines,widths,split_words=False):
+def wrap_page(page,cap,maxlines,widths,split_words=False,measure=None):
     if page.count(b'\x12')==1:
         plain,suffix=page.split(b'\x12');pause=b'\x12'
     elif page.count(b'\x12')==0 and b'\x0e' in page:
@@ -34,14 +34,15 @@ def wrap_page(page,cap,maxlines,widths,split_words=False):
     # Native 0E ends the displayed body. Preserve authored trailing bytes
     # (some resources have padding controls/digits) without interpreting them.
     if suffix and not suffix.startswith(b'\x0e'): raise ValueError('Unexpected page suffix')
+    measure = measure or (lambda tokens: advance(tokens, widths))
     ws=words(plain,widths);lines=[[]];used=0;broken=0
     for word in ws:
-        width=advance(word,widths)
+        width=measure(word)
         if width>cap:
             if not split_words or any(t.kind.startswith('ruby') for t in word): raise ValueError('Long word or ruby needs explicit layout review')
             if lines[-1]: lines.append([]);used=0
             for t in word:
-                v=advance([t],widths)
+                v=measure([t])
                 if used+v>cap and lines[-1]: lines.append([]);used=0;broken+=1
                 lines[-1].append(t.data);used+=v
             continue

@@ -14,10 +14,16 @@ incoming - outside files that need agent to look into
 - Always write change log
 - If user told you to remember anything write it down here, make sure to ask user if the new one conflict with old one
 - Do not create or publish a GitHub release until the user explicitly requests a release for that build. Translation and local builds do not imply release permission.
+- For console game: make sure the patch only modify things around real hardware boundary, if not sure document any change that could break the game when running on real hardware
+- Keep only latest version output, the other versions keep as xdelta (dcp for dreamcast) but only at most 10 recent version
 - Be conscious of subscription limit before creating sub-agents
 - Consider using https://github.com/nationalsecurityagency/ghidra if applicable
 
 ** REMEMBER **
+- Credit pow as project lead and rikineko as tester.
+- Follow the editorial-pass workflow in `BASE_RULES.md` for translated scripts: accuracy review, editorial review for clarity and character voice, then final proofreading.
+- Build debug tool using `debug_tools_guide.md`
+- Do not create or publish a GitHub release until the user explicitly requests a release for that build. Translation and local builds do not imply release permission.
 - Speech-bubble tails should point to the speaker's lips. Use reviewed portrait landmarks and scene placement when correcting them; resizing the English text box must preserve the intended speaker anchor. Record scoped fixes and unverified scenes instead of claiming automatic mouth tracking.
 - Both protagonists' default surname, given name and epithet must use Latin characters in the English build, including the values restored by Restore Defaults. Preserve custom player input and validate the name-entry/storage limits before changing the defaults.
 - Show the current build version above `github.com/retro-trans` in the bottom-right corner of the title screen. Update the displayed version for every new local build. Use `tools/build_local.py` so the title stamp and build manifest share the same version; older candidate builders are historical preparation tools.

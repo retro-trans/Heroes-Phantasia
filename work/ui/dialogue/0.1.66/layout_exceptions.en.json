@@ -1,0 +1,115 @@
+{
+  "version": "0.1.66",
+  "name_selector_limits": {
+    "0": 9,
+    "1": 17,
+    "2": 25,
+    "3": 15
+  },
+  "runtime_contract": [
+    {
+      "rva": 3031040,
+      "bytes": 524,
+      "sha256": "72506aefb9b2d208812e15132fc3a3bca8d4ced8c58468b9364a8f1b52200a43"
+    },
+    {
+      "rva": 24094960,
+      "bytes": 1064,
+      "sha256": "27b37e218fb9afa7d807ea9c65c2e914cd49e60c32c20d8c9881802069eb7e09"
+    },
+    {
+      "rva": 24096032,
+      "bytes": 1732,
+      "sha256": "4f2bd0b45b1aefe7253c4bb69200829ea67378704a508105dde79e95dea0d81a"
+    },
+    {
+      "rva": 3032000,
+      "bytes": 3648,
+      "sha256": "6437b584051a4603b819c7c33e81ea279cffca15b4e60db045b78e7eefbcad93"
+    },
+    {
+      "rva": 3035648,
+      "bytes": 1580,
+      "sha256": "d0858ce83ca780e02937d9191f6c55c40612341fc7c713f9befcf4fd96c6aa68"
+    },
+    {
+      "rva": 3044448,
+      "bytes": 912,
+      "sha256": "284c6b1aa3c1453e06d78c59ca96857e03d12ccdd07c7a91b0684e3a9de48a82"
+    },
+    {
+      "rva": 616800,
+      "bytes": 140,
+      "sha256": "2a55af952da6e1efd02c191b832ee85143aed2b2d3f8b114f76cbf2400d06a0d"
+    },
+    {
+      "rva": 975616,
+      "bytes": 4,
+      "sha256": "73b178c2f1627ac439e87a55147e648238f493d0e60c12833a77de713bd497b8"
+    },
+    {
+      "rva": 937668,
+      "bytes": 344,
+      "sha256": "686f4c5ec0b4ad5bb2b71df913549fb0a32b1788593d1f327e0fd8bd48d97964"
+    },
+    {
+      "rva": 938188,
+      "bytes": 272,
+      "sha256": "e4cadae245a090d34cb8fb19337a5c353935b5d13c5655c81fa60ad2b42b42c4"
+    },
+    {
+      "rva": 4580040,
+      "bytes": 74784,
+      "sha256": "3eba7ea4fe69838d3c45388e683581e3396506d988b402c2c1ae538957f9e59d"
+    },
+    {
+      "rva": 3043024,
+      "bytes": 128,
+      "sha256": "2406b75d849ccb60929ea88e4ef990e624d88a9f7104fda94e580e3a432167e5"
+    },
+    {
+      "rva": 962304,
+      "bytes": 324,
+      "sha256": "2a108741589ce1012ca0044c04705495ecf6836ca2080d4ee2c2d3567dbb8655"
+    },
+    {
+      "rva": 3049744,
+      "bytes": 216,
+      "sha256": "ea6ab368c6dbd79cd1c7c0fdc1cfb94289b1d559b547d9e4ea1477e1b24ca774"
+    },
+    {
+      "rva": 616940,
+      "bytes": 128,
+      "sha256": "0212d86801d0f5f787af38527dcdb3c15f0347d95cd66347844b09bf55005083"
+    },
+    {
+      "rva": 937660,
+      "bytes": 4,
+      "sha256": "00b5700151e549d778d28e476a39271e47e8b089c3b6295b25fdf56ec503386c"
+    },
+    {
+      "rva": 937688,
+      "bytes": 4,
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    {
+      "rva": 970300,
+      "bytes": 4,
+      "sha256": "198f69634735676067d679313cc1f2dbd9f9937e072f58f5cca93a808975d64f"
+    },
+    {
+      "rva": 937576,
+      "bytes": 4,
+      "sha256": "529baf7c6f177c950568a24b745820f84c3fae60be5c43641c96f3b868d2ccf0"
+    },
+    {
+      "rva": 937580,
+      "bytes": 4,
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    }
+  ],
+  "scope": "Unchanged inherited unsupported and name-layout risks; none is enlarged or modified by this build.",
+  "records": [],
+  "retained_maximum_name_risks": [],
+  "duplicate_only_exception_updates": 3
+}

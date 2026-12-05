@@ -1,0 +1,1285 @@
+{
+  "schema_version": 1,
+  "cues": {
+    "s0100101": {
+      "duration_ms": 15909,
+      "pages": [
+        [
+          0,
+          2400,
+          "Mois, I'm counting on you!"
+        ],
+        [
+          3300,
+          6600,
+          "Uncle! I'll hold back, okay?"
+        ],
+        [
+          7300,
+          11700,
+          "Ultimate technique of the Angol clan!"
+        ],
+        [
+          11700,
+          14200,
+          "Hellmageddon! One trillionth power!"
+        ]
+      ]
+    },
+    "s0100102": {
+      "duration_ms": 14285,
+      "pages": [
+        [
+          0,
+          2700,
+          "Mois, I'm counting on you!"
+        ],
+        [
+          2700,
+          6100,
+          "I'll protect you, Uncle!"
+        ],
+        [
+          6100,
+          10300,
+          "Ultimate technique of the Angol clan!"
+        ],
+        [
+          10300,
+          12800,
+          "Hellmageddon! One billionth power!"
+        ]
+      ]
+    },
+    "s0100103": {
+      "duration_ms": 14132,
+      "pages": [
+        [
+          0,
+          2700,
+          "Mois, I'm counting on you!"
+        ],
+        [
+          2700,
+          5300,
+          "Leave it to me!"
+        ],
+        [
+          5300,
+          9900,
+          "Ultimate technique of the Angol clan!"
+        ],
+        [
+          9900,
+          12300,
+          "Hellmageddon! One millionth power!"
+        ]
+      ]
+    },
+    "s0100104": {
+      "duration_ms": 16088,
+      "pages": [
+        [
+          0,
+          2700,
+          "Mois, I'm counting on you!"
+        ],
+        [
+          2700,
+          7600,
+          "I'll blow away anyone who picks on Uncle!"
+        ],
+        [
+          7600,
+          11800,
+          "Ultimate technique of the Angol clan!"
+        ],
+        [
+          11800,
+          14200,
+          "Hellmageddon! One thousandth power!"
+        ]
+      ]
+    },
+    "s0100105": {
+      "duration_ms": 14007,
+      "pages": [
+        [
+          0,
+          2800,
+          "Mois, I'm counting on you!"
+        ],
+        [
+          3000,
+          6200,
+          "What do you think you're doing to Uncle?!"
+        ],
+        [
+          6200,
+          10100,
+          "Ultimate technique of the Angol clan!"
+        ],
+        [
+          10100,
+          13800,
+          "Hellmageddon! Half power!"
+        ]
+      ]
+    },
+    "s0100106": {
+      "duration_ms": 17193,
+      "pages": [
+        [
+          0,
+          2800,
+          "Mois, I'm counting on you!"
+        ],
+        [
+          2800,
+          6800,
+          "You picked on Uncle, didn't you?"
+        ],
+        [
+          6800,
+          10100,
+          "Ultimate technique of the Angol clan!"
+        ],
+        [
+          10100,
+          14200,
+          "Hellmageddon! Full power!"
+        ]
+      ]
+    },
+    "s0100201": {
+      "duration_ms": 4778,
+      "pages": [
+        [
+          100,
+          2300,
+          "Take this, you jerk!"
+        ],
+        [
+          2300,
+          4000,
+          "Tamama Impact!"
+        ]
+      ]
+    },
+    "s0100301": {
+      "duration_ms": 7435,
+      "pages": [
+        [
+          400,
+          2800,
+          "Giroro, charging in!"
+        ],
+        [
+          5000,
+          7100,
+          "Drop dead!"
+        ]
+      ]
+    },
+    "s0100401": {
+      "duration_ms": 12988,
+      "pages": [
+        [
+          0,
+          1300,
+          "And... click!"
+        ],
+        [
+          5800,
+          7400,
+          "Here, have a taste of this!"
+        ],
+        [
+          7600,
+          10600,
+          "I'll shake you to pieces with my signal!"
+        ]
+      ]
+    },
+    "s0100501": {
+      "duration_ms": 9151,
+      "pages": [
+        [
+          0,
+          2400,
+          "Pray, leave this to me!"
+        ],
+        [
+          3400,
+          5200,
+          "Zero-Dimension Slash!"
+        ],
+        [
+          7500,
+          9000,
+          "Forgive me."
+        ]
+      ]
+    },
+    "s0120001": {
+      "duration_ms": 2995,
+      "pages": [
+        [
+          0,
+          2650,
+          "Ha ha ha! Drop dead!"
+        ]
+      ]
+    },
+    "s0190001": {
+      "duration_ms": 2858,
+      "pages": [
+        [
+          0,
+          2700,
+          "Mission complete."
+        ]
+      ]
+    },
+    "s0190101": {
+      "duration_ms": 1888,
+      "pages": [
+        [
+          350,
+          1800,
+          "Good grief!"
+        ]
+      ]
+    },
+    "s0190201": {
+      "duration_ms": 2682,
+      "pages": [
+        [
+          0,
+          2600,
+          "You've got some nerve!"
+        ]
+      ]
+    },
+    "s0200101": {
+      "duration_ms": 6852,
+      "pages": [
+        [
+          0,
+          3200,
+          "Shocking First Bullet!"
+        ]
+      ]
+    },
+    "s0200102": {
+      "duration_ms": 6842,
+      "pages": [
+        [
+          0,
+          3500,
+          "Destructive Second Bullet!"
+        ]
+      ]
+    },
+    "s0200103": {
+      "duration_ms": 8773,
+      "pages": [
+        [
+          0,
+          3100,
+          "Exterminating Last Bullet!"
+        ]
+      ]
+    },
+    "s0200201": {
+      "duration_ms": 19413,
+      "pages": [
+        [
+          0,
+          2500,
+          "Don't get cocky. Zetsuei!"
+        ],
+        [
+          12300,
+          13800,
+          "This ends now!"
+        ],
+        [
+          13800,
+          16000,
+          "Mighty blade of the left, Garyu!"
+        ],
+        [
+          16700,
+          19300,
+          "Mighty blade of the right, Fukuryu!"
+        ]
+      ]
+    },
+    "s0200401": {
+      "duration_ms": 8319,
+      "pages": [
+        [
+          0,
+          2900,
+          "Let's see if you can keep up!"
+        ],
+        [
+          3000,
+          7200,
+          "Shocking First Bullet!"
+        ]
+      ]
+    },
+    "s0200402": {
+      "duration_ms": 8633,
+      "pages": [
+        [
+          0,
+          2800,
+          "Let's see if you can keep up!"
+        ],
+        [
+          2800,
+          7500,
+          "Devastating Second Bullet!"
+        ]
+      ]
+    },
+    "s0200403": {
+      "duration_ms": 8434,
+      "pages": [
+        [
+          0,
+          2800,
+          "How about this?!"
+        ],
+        [
+          2900,
+          7300,
+          "Rapid-Kill Final Bullet!"
+        ]
+      ]
+    },
+    "s0201101": {
+      "duration_ms": 21472,
+      "pages": [
+        [
+          0,
+          6400,
+          "My trusty fist will smash you head-on!"
+        ],
+        [
+          7400,
+          13100,
+          "More! More! Shine even brighter!"
+        ],
+        [
+          14600,
+          20000,
+          "Shell Bullet Burst!"
+        ]
+      ]
+    },
+    "s0290101": {
+      "duration_ms": 1845,
+      "pages": [
+        [
+          0,
+          1700,
+          "Why, you...!"
+        ]
+      ]
+    },
+    "s0290201": {
+      "duration_ms": 1866,
+      "pages": [
+        [
+          600,
+          1850,
+          "Go get 'em!"
+        ]
+      ]
+    },
+    "s0290301": {
+      "duration_ms": 3000,
+      "pages": [
+        [
+          750,
+          2800,
+          "Tch. They're so tiny."
+        ]
+      ]
+    },
+    "s0290401": {
+      "duration_ms": 5824,
+      "pages": [
+        [
+          0,
+          5600,
+          "All for my love of Ryuho!"
+        ]
+      ]
+    },
+    "s0290601": {
+      "duration_ms": 7437,
+      "pages": [
+        [
+          0,
+          2300,
+          "Let me show you my trump card."
+        ],
+        [
+          4650,
+          7250,
+          "Eternity Extra Shot!"
+        ]
+      ]
+    },
+    "s0290701": {
+      "duration_ms": 2773,
+      "pages": [
+        [
+          0,
+          2700,
+          "What a bitter disappointment."
+        ]
+      ]
+    },
+    "s0290901": {
+      "duration_ms": 2474,
+      "pages": [
+        [
+          0,
+          2400,
+          "Take this!"
+        ]
+      ]
+    },
+    "s0300101": {
+      "duration_ms": 13043,
+      "pages": [
+        [
+          0,
+          2700,
+          "Kagutsuchi!"
+        ]
+      ]
+    },
+    "s0300104": {
+      "duration_ms": 13043,
+      "pages": [
+        [
+          0,
+          2500,
+          "Mikoto! That's enough!"
+        ]
+      ]
+    },
+    "s0300105": {
+      "duration_ms": 13043,
+      "pages": [
+        [
+          0,
+          3800,
+          "Natsuki, that's enough!"
+        ]
+      ]
+    },
+    "s0300201": {
+      "duration_ms": 8089,
+      "pages": [
+        [
+          0,
+          4900,
+          "Duran, load Chrome Cartridge!"
+        ]
+      ]
+    },
+    "s0300202": {
+      "duration_ms": 8018,
+      "pages": [
+        [
+          0,
+          4900,
+          "Duran, load Silver Cartridge!"
+        ]
+      ]
+    },
+    "s0300203": {
+      "duration_ms": 8062,
+      "pages": [
+        [
+          0,
+          5000,
+          "Duran, load Flash Cartridge!"
+        ]
+      ]
+    },
+    "s0300204": {
+      "duration_ms": 8089,
+      "pages": [
+        [
+          0,
+          2600,
+          "Shizuru, I..."
+        ],
+        [
+          2600,
+          6200,
+          "Duran, load Chrome Cartridge!"
+        ]
+      ]
+    },
+    "s0300205": {
+      "duration_ms": 8018,
+      "pages": [
+        [
+          0,
+          2600,
+          "Shizuru, I..."
+        ],
+        [
+          2600,
+          6200,
+          "Duran, load Silver Cartridge!"
+        ]
+      ]
+    },
+    "s0300206": {
+      "duration_ms": 8062,
+      "pages": [
+        [
+          0,
+          2600,
+          "Shizuru, I..."
+        ],
+        [
+          2600,
+          6200,
+          "Duran, load Flash Cartridge!"
+        ]
+      ]
+    },
+    "s0300301": {
+      "duration_ms": 7102,
+      "pages": [
+        [
+          0,
+          2200,
+          "Miroku!"
+        ]
+      ]
+    },
+    "s0300303": {
+      "duration_ms": 7102,
+      "pages": [
+        [
+          0,
+          3500,
+          "Nao! That's enough!"
+        ]
+      ]
+    },
+    "s0300304": {
+      "duration_ms": 7102,
+      "pages": [
+        [
+          0,
+          4200,
+          "I'll finish you now! Natsuki!"
+        ]
+      ]
+    },
+    "s0300401": {
+      "duration_ms": 18626,
+      "pages": [
+        [
+          0,
+          3500,
+          "Come forth, steed of steel! Gakutenou!"
+        ],
+        [
+          5400,
+          9200,
+          "The thunder of wheels sets our blood roaring!\nGakutenou!"
+        ],
+        [
+          9500,
+          13200,
+          "Spiral Dasher!"
+        ],
+        [
+          13900,
+          15500,
+          "Charge!"
+        ],
+        [
+          15700,
+          18500,
+          "Justice prevails!"
+        ]
+      ]
+    },
+    "s0300405": {
+      "duration_ms": 18396,
+      "pages": [
+        [
+          0,
+          2600,
+          "Mikoto! They're lying to you!"
+        ],
+        [
+          2600,
+          4500,
+          "Wake up already!"
+        ],
+        [
+          5200,
+          9100,
+          "The thunder of wheels sets our blood roaring!\nGakutenou!"
+        ],
+        [
+          9200,
+          13100,
+          "Spiral Dasher!"
+        ],
+        [
+          13900,
+          15200,
+          "Charge!"
+        ],
+        [
+          15500,
+          18300,
+          "Justice prevails!"
+        ]
+      ]
+    },
+    "s0390001": {
+      "duration_ms": 18688,
+      "pages": [
+        [
+          600,
+          3100,
+          "Quit your screeching!"
+        ],
+        [
+          4400,
+          5850,
+          "Kiyohime!"
+        ],
+        [
+          12100,
+          14300,
+          "Take care of them!"
+        ]
+      ]
+    },
+    "s0390101": {
+      "duration_ms": 11278,
+      "pages": [
+        [
+          0,
+          5200,
+          "Well, if we're doing this, I might as well\nenjoy every second of it."
+        ],
+        [
+          5200,
+          7000,
+          "Julia!"
+        ],
+        [
+          7000,
+          11200,
+          "They're annoying me. Get rid of them already."
+        ]
+      ]
+    },
+    "s0390301": {
+      "duration_ms": 2485,
+      "pages": [
+        [
+          0,
+          2450,
+          "Out of my way."
+        ]
+      ]
+    },
+    "s0400101": {
+      "duration_ms": 9425,
+      "pages": [
+        [
+          1500,
+          3100,
+          "It's over."
+        ],
+        [
+          4100,
+          5900,
+          "Well then..."
+        ],
+        [
+          6700,
+          8200,
+          "This should do it!"
+        ]
+      ]
+    },
+    "s0400103": {
+      "duration_ms": 9425,
+      "pages": [
+        [
+          0,
+          3500,
+          "Please give me back the book!"
+        ],
+        [
+          3500,
+          6300,
+          "Well then... Yah!"
+        ],
+        [
+          6400,
+          8300,
+          "This should do it!"
+        ]
+      ]
+    },
+    "s0400201": {
+      "duration_ms": 5760,
+      "pages": [
+        [
+          0,
+          2000,
+          "This will finish you!"
+        ]
+      ]
+    },
+    "s0400203": {
+      "duration_ms": 5760,
+      "pages": [
+        [
+          0,
+          2800,
+          "Go back to your original cells!"
+        ]
+      ]
+    },
+    "s0400301": {
+      "duration_ms": 2751,
+      "pages": [
+        [
+          0,
+          2700,
+          "This'll take you down!"
+        ]
+      ]
+    },
+    "s0400303": {
+      "duration_ms": 3029,
+      "pages": [
+        [
+          0,
+          3000,
+          "Great historical figures belong in books!"
+        ]
+      ]
+    },
+    "s0490001": {
+      "duration_ms": 2727,
+      "pages": [
+        [
+          0,
+          2700,
+          "This ought to give you a shock!"
+        ]
+      ]
+    },
+    "s0490101": {
+      "duration_ms": 2801,
+      "pages": [
+        [
+          550,
+          2750,
+          "Rest in peace!"
+        ]
+      ]
+    },
+    "s0500101": {
+      "duration_ms": 22026,
+      "pages": [
+        [
+          0,
+          2200,
+          "O one darker than twilight,"
+        ],
+        [
+          2200,
+          5600,
+          "buried in the flow of time,"
+        ],
+        [
+          5600,
+          9800,
+          "in your great name, I swear to the darkness."
+        ],
+        [
+          9800,
+          13700,
+          "Let all the fools who stand in our way"
+        ],
+        [
+          13700,
+          18700,
+          "meet the same destruction\nthrough the power we share!"
+        ],
+        [
+          18700,
+          21900,
+          "Dragon Slave!"
+        ]
+      ]
+    },
+    "s0500103": {
+      "duration_ms": 32310,
+      "pages": [
+        [
+          3300,
+          5400,
+          "O one darker than darkness,"
+        ],
+        [
+          5400,
+          7400,
+          "deeper than the night,"
+        ],
+        [
+          8000,
+          10700,
+          "you who drift upon the sea of chaos,"
+        ],
+        [
+          10900,
+          13000,
+          "golden Lord of Darkness,"
+        ],
+        [
+          13100,
+          15400,
+          "I pray to you here."
+        ],
+        [
+          15400,
+          17800,
+          "I swear to you here."
+        ],
+        [
+          18000,
+          22000,
+          "Let all the fools who stand in my way"
+        ],
+        [
+          23000,
+          28300,
+          "meet the same destruction\nthrough the power we share!"
+        ],
+        [
+          29000,
+          32000,
+          "Giga Slave!"
+        ]
+      ]
+    },
+    "s0500201": {
+      "duration_ms": 6848,
+      "pages": [
+        [
+          0,
+          1700,
+          "Light!"
+        ]
+      ]
+    },
+    "s0500301": {
+      "duration_ms": 4604,
+      "pages": [
+        [
+          0,
+          2000,
+          "Astral Vine!"
+        ]
+      ]
+    },
+    "s0500401": {
+      "duration_ms": 7741,
+      "pages": [
+        [
+          0,
+          3400,
+          "Now I'll show you the power of justice!"
+        ],
+        [
+          3400,
+          7700,
+          "Secret art of the Saillune royal family!\nPacifist Crush!"
+        ]
+      ]
+    },
+    "s0590001": {
+      "duration_ms": 2997,
+      "pages": [
+        [
+          0,
+          2400,
+          "I'm sorry."
+        ]
+      ]
+    },
+    "s0590101": {
+      "duration_ms": 2646,
+      "pages": [
+        [
+          0,
+          2600,
+          "I'll wipe out anyone who gets in my way."
+        ]
+      ]
+    },
+    "s0600101": {
+      "duration_ms": 11320,
+      "pages": [
+        [
+          600,
+          3000,
+          "If you're coming at me, give it all you've got!"
+        ],
+        [
+          3500,
+          5600,
+          "I shatter..."
+        ],
+        [
+          5600,
+          8300,
+          "Silence of Genesis!"
+        ]
+      ]
+    },
+    "s0600201": {
+      "duration_ms": 2473,
+      "pages": [
+        [
+          0,
+          2400,
+          "Leki, get them!"
+        ]
+      ]
+    },
+    "s0600301": {
+      "duration_ms": 4778,
+      "pages": [
+        [
+          0,
+          1700,
+          "Focus. Focus!"
+        ],
+        [
+          1700,
+          4700,
+          "I sing the Melody of the Morning Mist!"
+        ]
+      ]
+    },
+    "s0700101": {
+      "duration_ms": 12839,
+      "pages": [
+        [
+          0,
+          3200,
+          "Power, dwell in my hand!"
+        ],
+        [
+          8400,
+          12700,
+          "Louie Punch!"
+        ]
+      ]
+    },
+    "s0700201": {
+      "duration_ms": 3021,
+      "pages": [
+        [
+          0,
+          3000,
+          "If that's how it is, I'm going all out!"
+        ]
+      ]
+    },
+    "s0700301": {
+      "duration_ms": 2937,
+      "pages": [
+        [
+          0,
+          2900,
+          "You're not getting away with any more!"
+        ]
+      ]
+    },
+    "s0700401": {
+      "duration_ms": 4752,
+      "pages": [
+        [
+          0,
+          2850,
+          "O Mylee, god of war!"
+        ],
+        [
+          2850,
+          4700,
+          "Break apart!"
+        ]
+      ]
+    },
+    "s0790001": {
+      "duration_ms": 2336,
+      "pages": [
+        [
+          0,
+          2300,
+          "At this rate..."
+        ]
+      ]
+    },
+    "s0790101": {
+      "duration_ms": 2988,
+      "pages": [
+        [
+          0,
+          2950,
+          "Shall we end this here?"
+        ]
+      ]
+    },
+    "s0790201": {
+      "duration_ms": 2277,
+      "pages": [
+        [
+          0,
+          2250,
+          "Just disappear!"
+        ]
+      ]
+    },
+    "s0790301": {
+      "duration_ms": 2105,
+      "pages": [
+        [
+          0,
+          2080,
+          "You're in my way."
+        ]
+      ]
+    },
+    "s0800101": {
+      "duration_ms": 16960,
+      "pages": [
+        [
+          0,
+          4200,
+          "I have to do this."
+        ]
+      ]
+    },
+    "s0800102": {
+      "duration_ms": 16960,
+      "pages": [
+        [
+          1700,
+          4000,
+          "I'll take down the Chiropterans!"
+        ]
+      ]
+    },
+    "s0800103": {
+      "duration_ms": 16960,
+      "pages": [
+        [
+          0,
+          4200,
+          "Phantom!"
+        ]
+      ]
+    },
+    "s0800201": {
+      "duration_ms": 5160,
+      "pages": [
+        [
+          0,
+          2900,
+          "Saya is all I have."
+        ]
+      ]
+    },
+    "s0890001": {
+      "duration_ms": 3340,
+      "pages": [
+        [
+          0,
+          2800,
+          "Get out of the way!"
+        ]
+      ]
+    },
+    "s0900101": {
+      "duration_ms": 7833,
+      "pages": [
+        [
+          0,
+          1700,
+          "It's over."
+        ]
+      ]
+    },
+    "s0900201": {
+      "duration_ms": 32445,
+      "pages": [
+        [
+          2900,
+          5200,
+          "You won't die anyway, right?"
+        ],
+        [
+          17900,
+          19800,
+          "Stay back!"
+        ],
+        [
+          22600,
+          24000,
+          "Move!"
+        ],
+        [
+          25100,
+          27000,
+          "You're in my way."
+        ],
+        [
+          29800,
+          32400,
+          "I hate you."
+        ]
+      ]
+    },
+    "s0990001": {
+      "duration_ms": 2643,
+      "pages": [
+        [
+          0,
+          2600,
+          "Guess I'll have to teach you a lesson."
+        ]
+      ]
+    },
+    "s0990101": {
+      "duration_ms": 2989,
+      "pages": [
+        [
+          0,
+          2950,
+          "Let's liven things up!"
+        ]
+      ]
+    },
+    "s1000101": {
+      "duration_ms": 40844,
+      "pages": [
+        [
+          300,
+          4300,
+          "Crack Enforce! Hold together!"
+        ],
+        [
+          24500,
+          26900,
+          "The Gift is gathering in the Enforce!"
+        ],
+        [
+          26900,
+          29100,
+          "I can do it! This will work!"
+        ],
+        [
+          36500,
+          38700,
+          "I could destroy anything..."
+        ],
+        [
+          38900,
+          40800,
+          "...with this much power."
+        ]
+      ]
+    },
+    "s1000201": {
+      "duration_ms": 24405,
+      "pages": [
+        [
+          200,
+          4100,
+          "If you're still going to fight me,\nI'll end this in one shot!"
+        ],
+        [
+          9600,
+          14000,
+          "It can release all that energy at once.\nTime to put it to use!"
+        ],
+        [
+          14400,
+          16000,
+          "Go!"
+        ],
+        [
+          20900,
+          23200,
+          "Did Dad use it like this too?"
+        ],
+        [
+          23200,
+          24400,
+          "Did he?"
+        ]
+      ]
+    },
+    "s1090001": {
+      "duration_ms": 2871,
+      "pages": [
+        [
+          0,
+          2860,
+          "The Archmage will pass judgment!"
+        ]
+      ]
+    },
+    "s1090201": {
+      "duration_ms": 2998,
+      "pages": [
+        [
+          0,
+          2950,
+          "Both cannons at once! You can't dodge this!"
+        ]
+      ]
+    },
+    "s1090301": {
+      "duration_ms": 3000,
+      "pages": [
+        [
+          0,
+          2990,
+          "This blow will send you to your ancestors!"
+        ]
+      ]
+    }
+  }
+}

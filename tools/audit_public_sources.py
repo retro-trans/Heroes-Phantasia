@@ -1,6 +1,7 @@
 """Audit the staged public Git snapshot; read-only unless --write is requested."""
 import argparse,hashlib,json,re,subprocess
 from pathlib import Path
+from strip_jp import validate_english
 
 BANNED={'.iso','.cso','.pbp','.cpk','.bin','.elf','.pmf','.png','.jpg','.jpeg','.ttf','.otf','.zip','.xdelta','.exe','.dll','.ppst','.dmp','.pyc'}
 JP=re.compile(r'[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff\uff66-\uff9d]')
@@ -23,8 +24,10 @@ def audit():
         if name.startswith('work/translation/'):
             if not name.endswith('.en.json'):errors.append(name+': working translation staged')
             if JP.search(text):errors.append(name+': Japanese remains in English export')
-            data=json.loads(text);english_rows+=len(data['rows'])
-            if any('source' in row for row in data['rows']):errors.append(name+': Japanese source field staged')
+            data=json.loads(text)
+            try:validate_english(data)
+            except ValueError as error:errors.append(name+': '+str(error))
+            english_rows+=len(data.get('rows', []))
         rows.append(dict(path=name,bytes=len(b),sha256=hashlib.sha256(b).hexdigest()))
     if not rows:errors.append('Git index is empty')
     if errors:raise ValueError('\n'.join(errors))

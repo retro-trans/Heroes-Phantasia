@@ -54,7 +54,7 @@ def runtime_contract(executable):
 def resources(archive):
     _, rows = inventory(archive)
     with Path(archive).open('rb') as stream:
-        for row in rows:
+        for row in sorted(rows, key=lambda entry: entry['offset']):
             name = row['path']
             if not name.startswith(PREFIXES) or not name.endswith('.bin'): continue
             stream.seek(row['offset']); raw = stream.read(row['stored_size'])
@@ -91,11 +91,11 @@ def parent_halves(pages):
     minimum=max(v for p in pages for v in p['minimum_line_advances'])
     return tuple(v/2 for v in range(minimum,maximum+1,13))
 
-def fallback_fit(shape, pages, parent_half=None):
+def fallback_fit(shape, pages, parent_half=None, native_templates=None):
     """Check the native white interior with the owner's shared left origin."""
     if parent_half is None:
-        return all(fallback_fit(shape,pages,half) for half in parent_halves(pages))
-    t = templates()[shape]; half = parent_half
+        return all(fallback_fit(shape,pages,half,native_templates) for half in parent_halves(pages))
+    t = (templates() if native_templates is None else native_templates)[shape]; half = parent_half
     for p in pages:
         for n, advance in enumerate(p['line_advances']):
             top = t['text_offset'][1]+n*22; bottom = top+16
@@ -111,6 +111,15 @@ def fallback_fit(shape, pages, parent_half=None):
 def clip(lo, hi, p, v, a, b):
     if abs(v) < 1e-5: return (lo, hi) if a <= p <= b else (2,1)
     ka,kb = sorted(((a-p)/v, (b-p)/v)); return max(lo,ka),min(hi,kb)
+
+
+def posed_points(positions):
+    points = [tuple(key[1:3]) for key in positions if tuple(key[1:3]) != (0., 0.)]
+    samples = dict.fromkeys(points)
+    for a, b in zip(points, points[1:]):
+        for fraction in (.25, .5, .75):
+            samples[tuple(x+(y-x)*fraction for x,y in zip(a,b))] = None
+    return tuple(samples)
 
 def ray_fit(shape, position, parent_half, line_count):
     """Mirror v10 edge clipping, including the whole owner's maximum width."""
@@ -150,16 +159,21 @@ def ray_fit(shape, position, parent_half, line_count):
         if lo<=hi: return True
     return False
 
-def inspect(name, raw, p, index, widths):
+def inspect(name, raw, p, index, widths, native_templates=None):
     text = p['spans'][p['refs'][index][1]][0]
     if b'\x0e' not in text: return None
-    body = text.split(b'\x0e',1)[1]
+    # Only the first body terminator belongs to the renderer. Some battle
+    # entries keep fullwidth padding after it for their original resource.
+    content, terminator, _ = text.split(b'\x0e', 1)[1].partition(b'\x0e')
+    body = content + terminator
     try: tokens = tokenize_bytes(body, True)
     except ValueError: return None
     if not any(t.kind == 'latin' and not t.ruby for t in tokens): return None
     item = dict(resource=name, reference_index=index, text_sha256=sha(text))
     try:
         ch,l = layer(name,raw,p,index)
+        if l[5] in (0, 1):
+            return None  # These layers do not draw speech bubbles.
         shapes = [struct.unpack_from('<fHH',raw,ch+l[10]+8*k) for k in range(l[9])]
         positions = [struct.unpack_from('<4fI',raw,ch+l[14]+20*k) for k in range(l[13])]
         item['geometry_sha256'] = sha(struct.pack('<21I',*l)+raw[ch+l[10]:ch+l[10]+8*l[9]]+raw[ch+l[14]:ch+l[14]+20*l[13]])
@@ -172,7 +186,8 @@ def inspect(name, raw, p, index, widths):
             # Earlier animation poses are not covered by that landmark proof.
             if body!=b'Who will accompany you?\x12\x0e' or item['shape']!=8 or item['position']!=[369.,99.]:
                 raise ValueError('Reviewed Serish line changed; lip landmark guard requires renewed review')
-            raise ValueError('Reviewed Serish lip override; intermediate animation poses unverified')
+            if not all(key[1:3] == (369.,99.) for key in positions):
+                raise ValueError('Reviewed Serish lip override; intermediate animation poses unverified')
         if any(t.kind not in ('latin','control','ruby_open','ruby_close') or t.kind=='control' and t.code not in (1,0x10,0x11,0x12,0x0e,5,0x16,0x17,0x1a) for t in tokens):
             raise ValueError('Dynamic names, native glyphs or unsupported controls')
         if any(t.kind=='control' and t.code==1 and t.argument not in NAME_LIMITS for t in tokens): raise ValueError('Unreviewed name selector')
@@ -201,30 +216,43 @@ def inspect(name, raw, p, index, widths):
         halves=parent_halves(pages)
         if sum(len(v['line_advances']) for v in pages)>32: raise ValueError('Native owner exceeds 32-row geometry bound')
         if any(len(bytes.fromhex(v['body_hex']))>1024 for v in pages): raise ValueError('Native page scanner exceeds 1024-byte bound')
-        native = fallback_fit(item['shape'],pages)
+        native_by_width = {half: fallback_fit(item['shape'], pages, half, native_templates)
+                           for half in halves}
         failures=[]
+        points = posed_points(positions)
         for pi,page in enumerate(pages):
-            for key in settled:
-                failed=[half for half in halves if not ray_fit(item['shape'],key[1:3],half,len(page['line_advances'])) and not fallback_fit(item['shape'],pages,half)]
-                if failed: failures.append(dict(page=pi,position=list(key[1:3]),failed_parent_widths=[half*2 for half in failed]))
-        item.update(status='overflow' if failures else 'fit',fallback_white_interior_fit=native,failures=failures)
+            for point in points:
+                failed=[half for half in halves if not native_by_width[half]
+                        and not ray_fit(item['shape'],point,half,len(page['line_advances']))]
+                if failed: failures.append(dict(page=pi,position=list(point),failed_parent_widths=[half*2 for half in failed]))
+        item.update(status='overflow' if failures else 'fit',
+                    fallback_white_interior_fit=all(native_by_width.values()),failures=failures)
     except (ValueError,IndexError,struct.error) as ex:
         item.update(status='unverified',reason=str(ex))
     return item
 
+def installed_templates(executable):
+    installed = load_templates(executable, expected_sha256=sha(Path(executable).read_bytes()))
+    for original, current in zip(templates(), installed):
+        if original != current and (original['count'], current['count']) not in ((8, 8), (17, 17)):
+            raise ValueError('Changed template requires a new ray geometry model')
+    return installed
+
+
 def audit(archive, executable, overlays=None):
     widths=widths_from(executable); records=[]; totals=0; count=0
+    native_templates = installed_templates(executable)
     for name, raw in resources(archive):
         if overlays and name in overlays: raw=overlays[name]
         try: p=parse(name,raw)
         except ValueError: continue
         count+=1; totals+=len(p['refs'])
         for n in range(len(p['refs'])):
-            item=inspect(name,raw,p,n,widths)
+            item=inspect(name,raw,p,n,widths,native_templates)
             if item: records.append(item)
     return dict(schema_version=1,resources_examined=count,indexed_references=totals,english_body_references=len(records),
         counts={k:sum(r['status']==k for r in records) for k in ('fit','overflow','unverified')},records=records,
-        scope='All indexed phase, field, battle result and battle skit containers; shared whole-block width, every settled XY key, authored template or v10 ray clipping under zero rotation and unit runtime scale. Animated intermediate frames, transforms and natural playback are unverified.',full_game_visually_verified=False)
+        scope='All indexed phase, field, battle result and battle skit containers; shared whole-block width, authored XY keys and sampled intermediate positions at unit scale and zero rotation. Other transforms and natural playback are unverified.',full_game_visually_verified=False)
 
 def exception_key(r): return (r['resource'],r['reference_index'],r['text_sha256'],r.get('geometry_sha256'),r['reason'])
 

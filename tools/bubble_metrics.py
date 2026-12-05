@@ -22,10 +22,10 @@ TEMPLATE_STRIDE = 0x1EC
 EPSILON = 0.0001
 
 
-def load_templates(path=ELF):
+def load_templates(path=ELF, *, expected_sha256=SHA):
     data = pathlib.Path(path).read_bytes()
-    if hashlib.sha256(data).hexdigest() != SHA:
-        raise ValueError('Original executable hash changed')
+    if hashlib.sha256(data).hexdigest() != expected_sha256:
+        raise ValueError('Template executable hash changed')
     phoff = struct.unpack_from('<I', data, 28)[0]
     phnum = struct.unpack_from('<H', data, 44)[0]
     loads = [struct.unpack_from('<8I', data, phoff + n * 32)

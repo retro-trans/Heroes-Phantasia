@@ -1,0 +1,10 @@
+{
+  "version": "0.1.69",
+  "iso_bytes": 2905112576,
+  "iso_sha256": "870f0919d92ece4224d1e6bfda7ab4b844ab7024054e6a284385dbe0cb3c861a",
+  "executable_sha256": "902aa6ff70259a2b0902899b1c1e987dc821d15b42caf7b51af9c5d0089ab179",
+  "verified_nested_executable_and_title": true,
+  "unchanged_field_notice_and_skill_subtitle_metadata": true,
+  "english_body_references": 29884,
+  "dialogue_guard": true
+}

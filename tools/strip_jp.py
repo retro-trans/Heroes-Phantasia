@@ -10,6 +10,20 @@ SAFE_FIELDS = ('id', 'file', 'offset', 'byte_length', 'encoding', 'category',
                'speaker_id', 'target', 'status', 'notes', 'context', 'decisions',
                'source_omission_preserved', 'native_index')
 
+def validate_english(data):
+    """Check every string and key in an English export, including nested tables."""
+    if isinstance(data, str) and JP.search(data):
+        raise ValueError('Japanese remains in an English export')
+    if isinstance(data, dict):
+        if {'source', 'japanese', 'jp', 'text_jp'} & data.keys():
+            raise ValueError('Source text field remains in an English export')
+        for key, value in data.items():
+            validate_english(key)
+            validate_english(value)
+    elif isinstance(data, list):
+        for value in data:
+            validate_english(value)
+
 def export(data):
     rows = data if isinstance(data,list) else data['rows']
     clean=[]
@@ -25,8 +39,25 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('paths',nargs='*',default=[])
     p.add_argument('--write',action='store_true')
+    p.add_argument('--structured', action='store_true',
+                   help='Export existing English tables without changing their schema or byte identity')
     p.add_argument('--filled-only',action='store_true',help='Export only batches containing at least one draft')
     a=p.parse_args()
+    if a.structured:
+        if not a.paths:
+            p.error('--structured requires explicit input paths')
+        for name in a.paths:
+            path = pathlib.Path(name)
+            if not path.name.endswith('.json') or path.name.endswith('.en.json'):
+                p.error('--structured inputs must be working copies ending in .json')
+            raw = path.read_bytes()
+            data = json.loads(raw)
+            validate_english(data)
+            dest = path.with_name(path.stem+'.en.json')
+            print(json.dumps({'input': str(path), 'output': str(dest), 'bytes': len(raw)}))
+            if a.write:
+                dest.write_bytes(raw)
+        return
     paths=[pathlib.Path(x) for x in a.paths] if a.paths else sorted(pathlib.Path('work/translation/en').rglob('*.json'))
     paths=[x for x in paths if not x.name.endswith('.en.json')]
     for path in paths:

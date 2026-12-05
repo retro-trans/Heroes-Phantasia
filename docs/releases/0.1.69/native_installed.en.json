@@ -1,0 +1,38 @@
+{
+  "mode": "installed",
+  "shop": [
+    {
+      "phase": "after",
+      "choice_ids": [
+        121,
+        122
+      ],
+      "cases": [
+        {
+          "choice": "Yes",
+          "position": [
+            220.5,
+            150.0
+          ],
+          "native_glyphs": [
+            "0x8278",
+            "0x8285",
+            "0x8293"
+          ]
+        },
+        {
+          "choice": "No",
+          "position": [
+            220.5,
+            172.0
+          ],
+          "native_glyphs": [
+            "0x826d",
+            "0x828f"
+          ]
+        }
+      ]
+    }
+  ],
+  "member_memory_rows": 14
+}

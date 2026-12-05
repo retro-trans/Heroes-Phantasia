@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "language": "en",
+  "rows": [
+    {
+      "id": "playtest_065_EBOOT_149",
+      "file": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "category": "menu",
+      "target": "View",
+      "status": "translated",
+      "notes": "Short footer label for toggling the Equip display."
+    },
+    {
+      "id": "playtest_065_f102070_1",
+      "file": "fld/talk/f102070.bin",
+      "category": "reported_dialogue",
+      "target": "{1C}Princess Serish{0E}{01}1...{12}{10}Please take{11}great care...{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves Serish addressing the protagonist and urging great care. Both field pages fit the new tailless template with every supported player name width."
+    },
+    {
+      "id": "playtest_065_IsHelp_30",
+      "file": "menu/Gallery/spi/IsHelp.bin",
+      "category": "spirit_effects",
+      "target": "{16}00The name Robbers' Killer{11}{16}00strikes fear into the enemy.{11}{11}{16}00Raises your team's Attack.{11}{16}00Lowers enemy Accuracy.{11}{11}{16}00Lasts 5 turns.{0E}",
+      "status": "translated",
+      "notes": "Readable white help text. Retains the flavor, Attack increase, enemy Accuracy decrease and five-turn duration."
+    },
+    {
+      "id": "playtest_065_p102070_17",
+      "file": "phase/bin/p102070.bin",
+      "category": "reported_dialogue",
+      "target": "{1C}{01}1{0E}You knew{11}my dad...{12}{10}Hideo {01}0,{11}didn't you?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves the two-page question and runtime surname. Removes the printed hash and uses English given-name order with a space before the surname."
+    },
+    {
+      "id": "playtest_065_p102071_17",
+      "file": "phase/bin/p102071.bin",
+      "category": "reported_dialogue",
+      "target": "{1C}{01}1{0E}You knew{11}my dad...{12}{10}Hideo {01}0,{11}didn't you?{12}{0E}",
+      "status": "translated",
+      "notes": "Preserves the two-page question and runtime surname. Removes the printed hash and uses English given-name order with a space before the surname."
+    }
+  ]
+}
