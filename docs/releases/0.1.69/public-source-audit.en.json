@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "status": "public_source_index_audit_passed",
+  "files": 838,
+  "bytes": 29509080,
+  "english_translation_rows": 24165,
+  "game_assets_dumps_private_inputs_excluded": true,
+  "English_exports_without_Japanese_or_source_fields": true,
+  "credential_pattern_check_passed": true,
+  "Japanese_names_and_UI_terms_allowed": true,
+  "source_commit": "c0675f725cca01d73c23f7f18c856a3b85f7f20a"
+}

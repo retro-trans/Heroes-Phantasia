@@ -1,0 +1,33 @@
+{
+  "version": "0.1.69",
+  "url": "https://github.com/retro-trans/Heroes-Phantasia/releases/tag/untagged-351ccacac8883d2508f9",
+  "source_commit": "c0675f725cca01d73c23f7f18c856a3b85f7f20a",
+  "public": false,
+  "assets": [
+    {
+      "name": "BUILD-MANIFEST.json",
+      "bytes": 1521,
+      "sha256": "3c8db0bc401580140c86cc0378adffde309957b197e94ea4c8adf0c097f54d01"
+    },
+    {
+      "name": "Heroes-Phantasia-English-0.1.64-to-0.1.69.xdelta",
+      "bytes": 3250612,
+      "sha256": "d16a795f5f71709074aa516c13dbf98c2e611e6560265bd8220e5274cef6c500"
+    },
+    {
+      "name": "Heroes-Phantasia-English-0.1.69.xdelta",
+      "bytes": 410522206,
+      "sha256": "55784524b6a2a8ab00950886d89947c27c8f595fafa010f98c62cf5ebdae4ee3"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 392,
+      "sha256": "d415b8e78f565678431121976221cc5504a2951e9c9e67595654b694a677f7dc"
+    },
+    {
+      "name": "VALIDATION.json",
+      "bytes": 532,
+      "sha256": "8098761f9af1218946e60b3e381ac53e4e2f066c6cdace2fb36fc80c6693090b"
+    }
+  ]
+}

@@ -6,6 +6,7 @@
 - Translates the Member screen's position, character and unit controls, including the Collapse Unit state, related formation controls, and the warnings about disbanding units.
 - Keeps the existing aligned PSP executable footprint.
 - Packages the original-disc patch and an upgrade from the published v0.1.64 ISO for the authorized public release.
+- Published v0.1.69 as Latest. Both patches reproduce the reviewed ISO, all five uploaded assets match the local package, and the public Retro Trans Tools catalog routes verify.
 
 ## 0.1.68 - 2026-12-05 (Field notices and Shop)
 

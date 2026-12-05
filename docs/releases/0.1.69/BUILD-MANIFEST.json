@@ -1,0 +1,45 @@
+{
+  "game_id": "heroes-phantasia",
+  "game_name": "Heroes Phantasia",
+  "platform": "PSP",
+  "version": "0.1.69",
+  "source_commit": "c0675f725cca01d73c23f7f18c856a3b85f7f20a",
+  "schema_version": 1,
+  "patches": [
+    {
+      "patch": "Heroes-Phantasia-English-0.1.69.xdelta",
+      "edition": "English",
+      "language": "en",
+      "source_version": "original",
+      "source_format": "iso",
+      "target_format": "iso",
+      "source_sha256": "2c3583f377cdaa9132d349a0039d7f6ffe21cac093476c7746705e8af2b03b40",
+      "source_bytes": 1415020544,
+      "target_sha256": "870f0919d92ece4224d1e6bfda7ab4b844ab7024054e6a284385dbe0cb3c861a",
+      "target_bytes": 2905112576,
+      "patch_sha256": "55784524b6a2a8ab00950886d89947c27c8f595fafa010f98c62cf5ebdae4ee3",
+      "patch_bytes": 410522206
+    },
+    {
+      "patch": "Heroes-Phantasia-English-0.1.64-to-0.1.69.xdelta",
+      "edition": "English",
+      "language": "en",
+      "source_version": "0.1.64",
+      "source_format": "iso",
+      "target_format": "iso",
+      "source_sha256": "e21779587e2af8dae1419733567a43a141051c52b93c263749ec9c988ea51d25",
+      "source_bytes": 2873188352,
+      "target_sha256": "870f0919d92ece4224d1e6bfda7ab4b844ab7024054e6a284385dbe0cb3c861a",
+      "target_bytes": 2905112576,
+      "patch_sha256": "d16a795f5f71709074aa516c13dbf98c2e611e6560265bd8220e5274cef6c500",
+      "patch_bytes": 3250612
+    }
+  ],
+  "package_ids": [
+    {
+      "platform": "PSP",
+      "kind": "project",
+      "id": "heroes-phantasia"
+    }
+  ]
+}
