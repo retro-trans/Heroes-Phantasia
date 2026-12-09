@@ -1,0 +1,95 @@
+{
+  "client_version": "0.5.28",
+  "client_commit": "740940f84555b3c6aad3c741498b7652b095fc4d",
+  "test": "detect and verify routes through the checked intermediate ISOs",
+  "input_format": "iso",
+  "live_catalog": true,
+  "routes": [
+    {
+      "source_version": "0.1.64",
+      "recognized": true,
+      "source_sha256": "e21779587e2af8dae1419733567a43a141051c52b93c263749ec9c988ea51d25",
+      "assets": [
+        "Heroes-Phantasia-English-0.1.64-to-0.1.69.xdelta",
+        "Heroes-Phantasia-English-0.1.69-to-0.1.71.xdelta"
+      ],
+      "verified_intermediate_versions": [
+        "0.1.69"
+      ],
+      "final_patch_tested_in_direct_route": true
+    },
+    {
+      "source_version": "0.1.62",
+      "recognized": true,
+      "source_sha256": "b5f8fc65732f4e419d3e1413f8638139ecfccb46eeba665e97d32a9ebc034f42",
+      "assets": [
+        "Heroes-Phantasia-English-0.1.62-to-0.1.64.xdelta",
+        "Heroes-Phantasia-English-0.1.64-to-0.1.69.xdelta",
+        "Heroes-Phantasia-English-0.1.69-to-0.1.71.xdelta"
+      ],
+      "verified_intermediate_versions": [
+        "0.1.64",
+        "0.1.69"
+      ],
+      "final_patch_tested_in_direct_route": true
+    },
+    {
+      "source_version": "0.1.61",
+      "recognized": true,
+      "source_sha256": "154eba01e36a83d9dac00ae8f5d93d8473e7c5310a398b7942a83c68f2fc5674",
+      "assets": [
+        "Heroes-Phantasia-English-0.1.61-to-0.1.62.xdelta",
+        "Heroes-Phantasia-English-0.1.62-to-0.1.64.xdelta",
+        "Heroes-Phantasia-English-0.1.64-to-0.1.69.xdelta",
+        "Heroes-Phantasia-English-0.1.69-to-0.1.71.xdelta"
+      ],
+      "verified_intermediate_versions": [
+        "0.1.62",
+        "0.1.64",
+        "0.1.69"
+      ],
+      "final_patch_tested_in_direct_route": true
+    },
+    {
+      "source_version": "0.1.50",
+      "recognized": true,
+      "source_sha256": "fa420a494942817a7498615716b8b43bbc5ff4a817abb3cdb4354a90e89df8b8",
+      "assets": [
+        "Heroes-Phantasia-English-0.1.50-to-0.1.61.xdelta",
+        "Heroes-Phantasia-English-0.1.61-to-0.1.62.xdelta",
+        "Heroes-Phantasia-English-0.1.62-to-0.1.64.xdelta",
+        "Heroes-Phantasia-English-0.1.64-to-0.1.69.xdelta",
+        "Heroes-Phantasia-English-0.1.69-to-0.1.71.xdelta"
+      ],
+      "verified_intermediate_versions": [
+        "0.1.61",
+        "0.1.62",
+        "0.1.64",
+        "0.1.69"
+      ],
+      "final_patch_tested_in_direct_route": true
+    },
+    {
+      "source_version": "0.1.45",
+      "recognized": true,
+      "source_sha256": "5a59a2c07b1de69cac94efcc0d1114d97b0a48c91c08de95d8a55460b6d4b4ac",
+      "assets": [
+        "Heroes-Phantasia-English-0.1.45-to-0.1.50.xdelta",
+        "Heroes-Phantasia-English-0.1.50-to-0.1.61.xdelta",
+        "Heroes-Phantasia-English-0.1.61-to-0.1.62.xdelta",
+        "Heroes-Phantasia-English-0.1.62-to-0.1.64.xdelta",
+        "Heroes-Phantasia-English-0.1.64-to-0.1.69.xdelta",
+        "Heroes-Phantasia-English-0.1.69-to-0.1.71.xdelta"
+      ],
+      "verified_intermediate_versions": [
+        "0.1.50",
+        "0.1.61",
+        "0.1.62",
+        "0.1.64",
+        "0.1.69"
+      ],
+      "final_patch_tested_in_direct_route": true
+    }
+  ],
+  "already_current_no_op": true
+}

@@ -1,0 +1,37 @@
+{
+  "version": "0.1.71",
+  "iso_bytes": 2908162048,
+  "iso_sha256": "29f9a3c6dbe8cb69df1b67b42a5c76e1b4714aa8198044f0fb830218a5bfa227",
+  "installed_assets": [
+    {
+      "path": "PSP_GAME/SYSDIR/EBOOT.BIN",
+      "bytes": 15241016,
+      "sha256": "76485a93ce65c1e0510281228005f4caf21ddb2e38ff85b296413b3123b0f166"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/HP.CPK",
+      "bytes": 1447243776,
+      "sha256": "fcc4a4c0c2cc5647796672ba0d30f692439876b1ef073367db820974def6177d"
+    },
+    {
+      "path": "PSP_GAME/USRDIR/MOVIE/HPMOVE03.PMF",
+      "bytes": 30515200,
+      "sha256": "c2f6dbaa03b713c42ffad7e60c66f8664ea6d1def5bd82513fd75adb076d5946"
+    },
+    {
+      "path": "PSP_GAME/PIC0.PNG",
+      "bytes": 75181,
+      "sha256": "efbb190070a2ef843cb7044b4ed14e17711af595137f743b5a24d2b2c3a3332b"
+    },
+    {
+      "path": "PSP_GAME/ICON0.PNG",
+      "bytes": 33342,
+      "sha256": "b2bc258a1bef7cb13f5a1db4e9b6a30522a6b0c822dc82ffcbfc05d2435f72a0"
+    },
+    {
+      "path": "PSP_GAME/INSDIR/ICON0.PNG",
+      "bytes": 29086,
+      "sha256": "6eae74e444b888d40efd6cf75bf9a762f514bc47b55ec803b5ddc829513c487c"
+    }
+  ]
+}

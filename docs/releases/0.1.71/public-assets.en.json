@@ -1,0 +1,39 @@
+{
+  "tag": "v0.1.71",
+  "commit": "c92a348e447099bd12ae81923f84cde91f499430",
+  "public": true,
+  "url": "https://github.com/retro-trans/Heroes-Phantasia/releases/tag/v0.1.71",
+  "assets": [
+    {
+      "name": "BUILD-MANIFEST.json",
+      "sha256": "f7352d84716384493051ce028902d2b8370bae9fa442ba051e9d325c66ef1075",
+      "bytes": 1520,
+      "url": "https://github.com/retro-trans/Heroes-Phantasia/releases/download/v0.1.71/BUILD-MANIFEST.json"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "sha256": "71bea8a0093e39b2ed4d7894d8024a004c03edef63bb2a81016a97497b109169",
+      "bytes": 392,
+      "url": "https://github.com/retro-trans/Heroes-Phantasia/releases/download/v0.1.71/SHA256SUMS.txt"
+    },
+    {
+      "name": "VALIDATION.json",
+      "sha256": "de50faacbd2c403130a4cf8931e237fea466231272ebe28bb0b2c3aae8918238",
+      "bytes": 532,
+      "url": "https://github.com/retro-trans/Heroes-Phantasia/releases/download/v0.1.71/VALIDATION.json"
+    },
+    {
+      "name": "Heroes-Phantasia-English-0.1.71.xdelta",
+      "sha256": "b633d727a7c6143247e6ef44eba69bfbb2a52b4a7e27bcc69a25ee57d540c9a8",
+      "bytes": 410703471,
+      "url": "https://github.com/retro-trans/Heroes-Phantasia/releases/download/v0.1.71/Heroes-Phantasia-English-0.1.71.xdelta"
+    },
+    {
+      "name": "Heroes-Phantasia-English-0.1.69-to-0.1.71.xdelta",
+      "sha256": "cbf6d8e43fa9a7cb7e9795d7588d50e81cd8ffe10abe8f0bc235462d935380d4",
+      "bytes": 420154,
+      "url": "https://github.com/retro-trans/Heroes-Phantasia/releases/download/v0.1.71/Heroes-Phantasia-English-0.1.69-to-0.1.71.xdelta"
+    }
+  ],
+  "all_public_downloads_verified": true
+}

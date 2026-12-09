@@ -5,6 +5,7 @@
 - Restores the complete Field Effect, Ally and Foe labels on Spirit cards and translates the turn count label.
 - Aligns the Spirit labels, effect values and arrows in columns. The user count and turn count share a number column.
 - Gives the Accessory labels and shared stat labels consistent antialiased lettering in both PSP editions.
+- Published as Latest on 2026-12-10. The full Japanese ISO patch and the direct v0.1.69 upgrade reproduce the same v0.1.71 ISO through Retro Trans Automatic.
 
 ## 0.1.70 - 2026-12-06 (Skill subtitle presentation)
 

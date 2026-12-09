@@ -1,0 +1,28 @@
+{
+  "client_version": "0.5.28",
+  "client_commit": "740940f84555b3c6aad3c741498b7652b095fc4d",
+  "test": "detect, select, apply, hash and recognize output",
+  "input_format": "iso",
+  "live_catalog": true,
+  "routes": [
+    {
+      "source_version": "original",
+      "source_sha256": "2c3583f377cdaa9132d349a0039d7f6ffe21cac093476c7746705e8af2b03b40",
+      "assets": [
+        "Heroes-Phantasia-English-0.1.71.xdelta"
+      ],
+      "output_bytes": 2908162048,
+      "output_sha256": "29f9a3c6dbe8cb69df1b67b42a5c76e1b4714aa8198044f0fb830218a5bfa227"
+    },
+    {
+      "source_version": "0.1.69",
+      "source_sha256": "870f0919d92ece4224d1e6bfda7ab4b844ab7024054e6a284385dbe0cb3c861a",
+      "assets": [
+        "Heroes-Phantasia-English-0.1.69-to-0.1.71.xdelta"
+      ],
+      "output_bytes": 2908162048,
+      "output_sha256": "29f9a3c6dbe8cb69df1b67b42a5c76e1b4714aa8198044f0fb830218a5bfa227"
+    }
+  ],
+  "already_current_no_op": true
+}
