@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.71 - 2026-12-06 (Shop detail cards)
+
+- Restores the complete Field Effect, Ally and Foe labels on Spirit cards and translates the turn count label.
+- Aligns the Spirit labels, effect values and arrows in columns. The user count and turn count share a number column.
+- Gives the Accessory labels and shared stat labels consistent antialiased lettering in both PSP editions.
+
+## 0.1.70 - 2026-12-06 (Skill subtitle presentation)
+
+- Moves skill subtitles 47 pixels lower on the PSP screen and replaces the panel with a one-pixel dark outline around the white text.
+- Preserves the subtitle wording, timing, battle loading behavior, and executable memory footprint.
+
 ## 0.1.69 - 2026-12-06 (Shop and Member controls)
 
 - Restores visible Yes and No choices in the Shop's purchase and sale dialogs.

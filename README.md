@@ -6,7 +6,7 @@ English fan translation of the PSP game *Heroes Phantasia* (ULJS-00456). The pat
 
 Use the latest [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest) for automatic patching:
 
-1. Open **Automatic**, click **Refresh catalog**, and browse to your original Japanese ISO or the published 0.1.64 English ISO.
+1. Open **Automatic**, click **Refresh catalog**, and browse to your original Japanese ISO or a supported published English ISO.
 2. Select **Heroes Phantasia**, English edition.
 3. Leave **Target** on **Latest**, choose a new output filename, and apply the patch. Retro Trans downloads the matching patch and verifies the result.
 
@@ -17,16 +17,16 @@ For manual patching:
 1. Dump your own Japanese disc to an ISO. The full patch accepts this exact image:
    - `Heroes Phantasia (Japan).iso`, **1,415,020,544 bytes**
    - SHA-256 `2c3583f377cdaa9132d349a0039d7f6ffe21cac093476c7746705e8af2b03b40`
-2. Download `Heroes-Phantasia-English-0.1.69.xdelta` from [Releases](https://github.com/retro-trans/Heroes-Phantasia/releases/latest).
+2. Download `Heroes-Phantasia-English-0.1.71.xdelta` from [Releases](https://github.com/retro-trans/Heroes-Phantasia/releases/latest).
 3. Apply it with xdelta3 or [DeltaPatcher](https://github.com/marco-calautti/DeltaPatcher):
 
    ```text
-   xdelta3 -d -s "Heroes Phantasia (Japan).iso" Heroes-Phantasia-English-0.1.69.xdelta "Heroes Phantasia English 0.1.69.iso"
+   xdelta3 -d -s "Heroes Phantasia (Japan).iso" Heroes-Phantasia-English-0.1.71.xdelta "Heroes Phantasia English 0.1.71.iso"
    ```
 
-4. Check the output against `BUILD-MANIFEST.json`, then boot it in PPSSPP. Version 0.1.69 produces **2,905,112,576 bytes**, SHA-256 `870f0919d92ece4224d1e6bfda7ab4b844ab7024054e6a284385dbe0cb3c861a`.
+4. Check the output against `BUILD-MANIFEST.json`, then boot it in PPSSPP. Version 0.1.71 produces **2,908,162,048 bytes**, SHA-256 `29f9a3c6dbe8cb69df1b67b42a5c76e1b4714aa8198044f0fb830218a5bfa227`.
 
-The larger output contains appended translation resources. The release provides a full patch from the original Japanese ISO and `Heroes-Phantasia-English-0.1.64-to-0.1.69.xdelta` for the exact published 0.1.64 ISO. Retro Trans selects the matching route automatically. Both patches produce the same image. Published 0.1.62, 0.1.61, 0.1.50, and 0.1.45 images can upgrade through the existing intermediate routes.
+The larger output contains appended translation resources. The release provides a full patch from the original Japanese ISO and `Heroes-Phantasia-English-0.1.69-to-0.1.71.xdelta` for the exact published 0.1.69 ISO. Retro Trans selects the matching route automatically. Both patches produce the same image. Published 0.1.64, 0.1.62, 0.1.61, 0.1.50, and 0.1.45 images can upgrade through the existing intermediate routes.
 
 ## Check the translation
 
